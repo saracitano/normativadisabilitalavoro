@@ -1,5 +1,5 @@
 # MASTERFILE — Neurodivergenza Diversità al lavoro
-> **Documento canonico di continuità del progetto** · Versione 1.3 · Revisione: **16 novembre 2026** · Repository: [saracitano/normativadisabilitalavoro](https://github.com/saracitano/normativadisabilitalavoro) · Branch: `main`.
+> **Documento canonico di continuità del progetto** · Versione 1.4 · Revisione: **23 novembre 2026** · Repository: [saracitano/normativadisabilitalavoro](https://github.com/saracitano/normativadisabilitalavoro) · Branch: `main`.
 >
 > **All'avvio di una nuova chat:** fornire questo URL e chiedere di leggere integralmente `MASTERFILE.md`, `README.md`, l'audit JSON e i file pertinenti prima di apportare modifiche. Il contenuto del masterfile è una *istantanea versionata*; non sostituisce la verifica degli ultimi commit.
 
@@ -37,12 +37,12 @@ Il progetto si fonda su una convergenza di:
 
 Le domande sopra sono **linee progettuali** e non risultati empirici dimostrati. Non trasferire qui dati individuali o indagini non autorizzate alla diffusione. Per il contesto generale v. [visione scientifica](docs/visione-scientifica.md).
 
-## 2. Banca dati normativa: strutture e copertura (ricontrollo 16/11/2026; seed aggiornato al 08/11/2026)
-**Stato dei file GitHub al 16/11/2026 (non certificazione normativa):**
+## 2. Banca dati normativa: strutture e copertura (ricontrollo 23/11/2026; seed aggiornato al 08/11/2026)
+**Stato dei file GitHub al 23/11/2026 (non certificazione normativa):**
 - **63 atti censiti** in [`app/seed.json`](app/seed.json).
 - **33 schede di articolo** relative a **2 atti pilota**: Legge 68/1999 e D.Lgs. 216/2003.
 - **61 atti** sono catalogati **solo a livello di atto**.
-- Il [catalogo documentale](normativa/CATALOGO-NORMATIVO-1994-2026.md) ha ricevuto integrazioni il **9 e il 16 novembre**, ma il **seed resta a 63 atti**, con ultimo aggiornamento interno 08/11/2026. Le nuove fonti **non sono ancora state implementate** nel database.
+- Il [catalogo documentale](normativa/CATALOGO-NORMATIVO-1994-2026.md) ha ricevuto integrazioni il **9, 16 e 23 novembre**, ma il **seed resta a 63 atti**, con ultimo aggiornamento interno 08/11/2026. Le nuove fonti **non sono ancora state implementate** nel database.
 - **0 testi XML integrali ufficiali distribuiti nel repository** per l'intero corpus; **0 articoli con attestazione giuridica completa**.
 - Archiviazione SQLite e importatori/analizzatori software presenti. La **presenza di codice** non prova l'esito dei test o un'importazione già eseguita.
 
@@ -56,6 +56,8 @@ Le domande sopra sono **linee progettuali** e non risultati empirici dimostrati.
 **Famiglie di norme trattate:** collocamento mirato, quote e convenzioni, accertamento della disabilità, obblighi dei datori, antidiscriminazione e accomodamenti, concorsi e DSA, congedi e assistenza, lavoro pubblico, reinserimento INAIL, cooperazione/impresa sociale, sicurezza, privacy dei dati sanitari, accessibilità digitale, IA e selezione, norme UE e prime fonti regionali.
 
 **Aggiornamenti documentali da integrare nel seed:** il 09/11 sono state registrate tre integrazioni retrospettive (DM 23/07/2026 incentivi, DPR 12/03/2026 Piano, CGUE C-597/24). Il 16/11 il catalogo ha registrato il **D.Lgs. 208/2026**, pubblicato in GU il 14/11/2026 e con entrata in vigore indicata al **02/12/2026**: al 16/11 **non è ancora in vigore**. Riguarda il lavoro tramite piattaforme digitali e, secondo la ricognizione documentata nel catalogo § 15, l'art. 6 disciplina anche l'inferenza della disabilità dai dati nei sistemi automatizzati. Il riferimento alla direttiva (UE) 2024/2831 è presente nel catalogo, ma la sua versione consolidata non è stata riverificata direttamente su EUR-Lex. Queste schede non equivalgono a testi integrali importati o a una validazione giuridica articolo per articolo. Consultare il [catalogo, sezioni 14–15](normativa/CATALOGO-NORMATIVO-1994-2026.md) per fonti, date e limiti.
+
+**Ricognizione documentale del 23/11/2026 (catalogo § 16, non seed):** aggiunto il **DM Lavoro n. 134 del 5 ottobre 2026**, il cui comunicato è stato pubblicato nella **GU n. 271 del 20/11/2026 (26A06034)**. Il decreto tratta pubblicazione delle offerte su **SIISL** e condizioni procedurali per determinati benefici contributivi; la rilevanza per disabilità/neurodivergenza è **condizionata e indiretta**, non una misura specifica. Il catalogo documenta l'art. 3 e la transizione sperimentale fino al 30/11, con regole indicate dal Ministero per il 01/12; **non è stato certificato** il coordinamento con gli incentivi L. 68/1999, né tutte le eccezioni e istruzioni INPS. La ricognizione 17–23/11 è **mirata e non esaustiva**: il fascicolo GU SG del 21/11 non è stato esaminato integralmente. Fonte: [catalogo § 16](normativa/CATALOGO-NORMATIVO-1994-2026.md). **Nessun nuovo atto è stato aggiunto al seed o all'audit storico**.
 
 **Esempi fondamentali (non elenco esaustivo):** L. 104/1992; L. 68/1999; DPR 333/2000; direttiva 2000/78/CE; D.Lgs. 216/2003; L. 67/2006; L. 18/2009 e Convenzione ONU; L. 170/2010 (DSA, pertinenza differenziata); D.Lgs. 151/2015; D.Lgs. 62/2024; L. 106/2025; Regolamento UE 2024/1689. Usare per ciascuno la fonte e la specifica versione temporale, non questa sintesi.
 
@@ -124,8 +126,8 @@ Conservare URL **puntuali** degli atti, non soltanto la homepage dell'ente. Quan
 
 ## 7. Registro delle lacune e priorità operative
 ### Priorità alta
-- **Riconciliare catalogo e database:** valutare l'inserimento nel seed del D.Lgs. 208/2026 e delle altre fonti documentate il 09/11, registrando date di pubblicazione/entrata in vigore e applicabilità; aggiornare solo allora il conteggio degli atti e l'audit.
-- **Rivedere il monitor tecnico:** il [rapporto del 09/11](monitor/latest-report.json) registra **15 URL controllati** e **48 URL generici saltati** su 63 atti; migliorare i permalink prima di attribuire copertura al monitor. Baseline/hash non dimostrano vigenza.
+- **Riconciliare catalogo e database:** valutare l'inserimento nel seed del D.Lgs. 208/2026, del DM Lavoro 134/2026 (solo se giuridicamente e tematicamente pertinente) e delle fonti documentate il 09/11; registrare date di pubblicazione, decorrenze, ambito e applicabilità. Aggiornare solo allora i conteggi e l'audit.
+- **Rivedere il monitor tecnico:** il [rapporto del 23/11](monitor/latest-report.json) registra **15 URL controllati**, **48 URL generici saltati**, **3 possibili cambiamenti di pagina da esaminare** (L. 68/1999, D.Lgs. 216/2003 e L.R. Lombardia 13/2003) e **12 pagine senza cambiamento rilevato**. Migliorare i permalink prima di attribuire copertura al monitor. Impronte/hash non dimostrano vigenza né modifiche legislative.
 - Completare **le 18 verifiche individuali ancora aperte** e rivedere le evidenze già presenti con URL e controllo della versione esatta.
 - Acquisire via canali ufficiali i testi **integrali** delle 63 fonti rilevanti, distinguendo leggi da atti amministrativi e fonti storiche.
 - Popolare articoli e commi; costruire **relazioni di modifica/abrogazione/efficacia differita**.
@@ -159,6 +161,7 @@ Conservare URL **puntuali** degli atti, non soltanto la homepage dell'ente. Quan
 | 2026-11-09 | 1.1 | Ricognizione ufficiale normativa: tre integrazioni retrospettive nel catalogo (DM 23/07/2026 incentivi, DPR 12/03/2026 Piano, CGUE C-597/24); nessuna nuova pubblicazione successiva all'8/11 confermata; vigenza articolo per articolo non certificata |
 | 2026-11-16 | 1.2 | Nuovo D.Lgs. 208/2026 pubblicato il 14/11, con entrata in vigore indicata al 02/12/2026: protezione dati sulla disabilità nel lavoro mediante piattaforme digitali (art. 6), trasparenza e supervisione; scheda documentata nel catalogo § 15. Database seed ancora 63 atti: **non** aggiornato. Ricognizione UE e GU 13/11 non esaustiva |
 | 2026-11-16 | 1.3 | Riconciliazione con README, seed, audit, catalogo e commit recenti; corretta intestazione ferma a 1.1, distinta la nuova fonte nel catalogo dai 63 atti del database; registrato monitor 09/11 (15 URL controllati, 48 generici esclusi); aggiunte priorità per integrazione e controllo temporale. Nessuna certificazione articolo/comma |
+| 2026-11-23 | 1.4 | Riconciliati gli ultimi commit: catalogo § 16 con DM Lavoro 134/2026 (comunicato GU 20/11, SIISL, rilevanza condizionata) e monitor 23/11 (15 URL controllati, 48 esclusi, 3 impronte cambiate, 12 invariate). Seed e audit immutati a 63 atti, 33 schede, 45 tracce istituzionali e 18 verifiche individuali mancanti; nessuna certificazione di articoli. Registrati limiti della ricerca GU 21/11 e della verifica di applicabilità. |
 
 ## 9. Come riprendere il lavoro in una nuova chat
 **Testo da incollare nella nuova chat:**
