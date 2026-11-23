@@ -212,3 +212,41 @@ Il catalogo è un **indice di lavoro con fonti identificabili**, non un certific
 | 2026-11-16 | Ricerca GU/Normattiva/Ministero/EUR-Lex, confronto con ricognizione 09/11/2026 | Nessun'altra modifica pertinente confermata; GU 13/11 non accessibile; controllo non esaustivo |
 
 **Avvertenza:** non aggiornare automaticamente il numero degli atti del database `app/seed.json`: l'aggiunta in questo documento è **catalogazione**, non implementazione nel database. Nessuna certificazione di vigenza individuale o diritto esigibile è implicita.
+
+
+## 16. Ricognizione del 23 novembre 2026 — fonti pubblicate dopo il 16 novembre
+
+**Finestra:** 17–23 novembre 2026, fino alla consultazione del 23/11. **Metodo:** confronto mirato di sommari GU Serie Generale, sezione normativa e comunicati del Ministero del Lavoro, riferimenti Normattiva ed EUR-Lex. Questo controllo **non equivale** a lettura integrale di tutti i fascicoli, né a certificazione della vigenza di ogni disposizione. Il fascicolo GU SG n. 272 del 21/11 è reperibile come PDF, ma non è stato analizzato integralmente; non si formula quindi una dichiarazione di assenza di novità in quel fascicolo.
+
+### Novità ufficiale da registrare — DM Lavoro n. 134 del 5 ottobre 2026 / comunicato GU 26A06034
+
+| Campo | Esito documentato |
+|---|---|
+| **Identificativo e data dell'atto** | Decreto del Ministro del Lavoro e delle Politiche Sociali **n. 134 del 5 ottobre 2026**; atto **anteriore** alla finestra, ma **comunicato pubblicato in GU il 20 novembre 2026** con codice **26A06034**. |
+| **Fonte istituzionale** | [GU Serie Generale n. 271 del 20/11/2026 — comunicato 26A06034](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26A06034&atto.dataPubblicazioneGazzetta=2026-11-20&elenco30giorni=false); [Ministero del Lavoro — comunicato dell'8/10/2026](https://www.lavoro.gov.it/notizie/pagine/bonus-assunzioni-e-siisl-firmato-il-decreto-attuativo); [Ministero del Lavoro — testo del DM n. 134/2026 (PDF)](https://www.lavoro.gov.it/sites/default/files/documenti-e-norme/normativa/Decreto_ministeriale_n_134_del_5_ottobre_2026.pdf). |
+| **Oggetto** | Pubblicazione delle posizioni di lavoro su **SIISL** ai fini dei benefici contributivi, comunicazioni obbligatorie e obblighi delle agenzie per il lavoro; attuazione dell'art. 14, commi 1–4, del D.L. 159/2025 convertito dalla L. 198/2025. |
+| **Disposizione esaminata** | **Art. 3, commi 1–2**, nel testo ministeriale: dal 1° aprile 2026 è previsto il collegamento tra pubblicazione della posizione e benefici contributivi; **fino al 30 novembre 2026** opera la possibilità sperimentale di pubblicazione successiva all'assunzione. Il Ministero chiarisce che dal **1° dicembre 2026** la pubblicazione deve essere preventiva o contestuale, con identificativo nel flusso UNIEMENS secondo le istruzioni INPS. |
+| **Conferenza al progetto** | **Condizionata/indiretta**: disciplina trasversale di incentivi e processi di assunzione, **non** misura esclusiva per disabilità o neurodivergenza. Verificare separatamente se e in quali casi gli incentivi per assunzione di persone con disabilità siano interessati. |
+| **Vigenza e applicabilità** | **Pubblicazione e testo art. 3 riscontrati**, ma **non è stata svolta una verifica giuridica esaustiva** di eventuali eccezioni, modifiche, regime intertemporale, coordinamento con incentivi ex L. 68/1999 e istruzioni INPS. Non qualificare automaticamente come applicabili a tutte le agevolazioni le regole sintetizzate. |
+
+**Nota temporale:** la notizia ministeriale è dell'**8 ottobre 2026**; la novità nella finestra di questa ricognizione è il **comunicato GU del 20 novembre**, non l'adozione del decreto.
+
+### Esclusioni e controlli senza nuove fonti dirette confermate
+
+- **GU Serie Generale n. 268 del 17/11, n. 269 del 18/11, n. 270 del 19/11 e n. 271 del 20/11:** sommari consultati. Il comunicato **26A06034** è la fonte lavoristica nuova/recuperata sopra descritta; non sono state individuate nei sommari esaminati altre norme **direttamente** dedicate a disabilità e neurodivergenza nel lavoro.
+- **GU SG n. 272 del 21/11:** [PDF ufficiale disponibile](https://www.gazzettaufficiale.it/eli/gu/2026/11/21/272/sg/pdf), ma sommario web non accessibile in questa ricognizione e PDF non verificato integralmente. **Controllo incompleto**.
+- **Ministero del Lavoro, sezione normativa:** rilevati provvedimenti 17–20 novembre su organismi paritetici, verifiche di attrezzature e casi individuali di integrazione salariale; nessuno inserito come disciplina generale della disabilità lavorativa. [Indice ministeriale](https://www.lavoro.gov.it/documenti-e-norme/normative/Pagine/Normativa).
+- **Ministero del Lavoro, pagina disabilità:** la fonte più recente specificamente elencata resta il decreto interministeriale del **5 giugno 2026** sul Fondo per il diritto al lavoro, già censito; [pagina istituzionale](https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/Pagine/Normativa).
+- **Normattiva:** consultato il riferimento consolidato al [D.Lgs. 62/2024](https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED/20250707), che indica aggiornamenti pubblicati fino al 7 agosto 2026; **non verificata** in questa sessione la vigenza di tutti gli articoli alla data del 23 novembre.
+- **EUR-Lex:** ricerche mirate su disabilità, occupazione e accessibilità nel periodo non hanno prodotto **nuovi atti UE confermati e pertinenti**. Nessuna attestazione di assenza esaustiva, né confronto completo delle versioni consolidate.
+- **GU 3ª Serie Speciale n. 45 del 21/11:** il testo ufficiale contiene una modifica regionale laziale sul progetto **“Autismo in rete”** e finanziamenti sociosanitari, ma non è stata dimostrata una disciplina del lavoro. [PDF GU](https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20261121&edizione=0&estensione=pdf&home=true&numeroGazzetta=45&numeroSupplemento=0&progressivo=0&tipoSerie=S3&tipoSupplemento=GU). **Non aggiunto come norma sul lavoro**.
+
+### Registro delle modifiche — 23 novembre 2026
+
+| Data controllo | Tipo | Oggetto | Stato |
+|---|---|---|---|
+| 2026-11-23 | **Pubblicazione GU nella finestra** | Comunicato **26A06034**, GU 20/11, relativo al **DM Lavoro 134/2026** e agli obblighi SIISL per benefici contributivi | **Identificativo, pubblicazione, testo ministeriale e art. 3 riscontrati**; applicabilità a specifici incentivi disabilità **non confermata** |
+| 2026-11-23 | Ricerca senza nuova fonte diretta confermata | Sommari GU 17–20/11; Ministero Lavoro; Normattiva; EUR-Lex | Nessun altro atto specifico confermato nella ricerca mirata; **non esaustiva** |
+| 2026-11-23 | **Limite documentale** | GU SG 21/11 e verifiche consolidate UE/nazionali | Controlli non completati; **nessuna certificazione di vigenza articolo per articolo** |
+
+**Stato del database:** questa integrazione aggiorna **soltanto il catalogo permanente**, non `app/seed.json`, né l'audit storico dell'8 novembre. Nessuna fonte nuova è stata promossa automaticamente a disposizione vigente applicabile.
