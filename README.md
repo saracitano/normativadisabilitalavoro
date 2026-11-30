@@ -105,3 +105,9 @@ Tre nuovi casi (SAP, auticon Italia, Enel Italia) integrano i quattro già censi
 - [Critic dei casi aziendali](ricerca_valutativa/critic_casi.py)
 
 Il protocollo è stato predisposto, **non** eseguito: nessuna intervista o dato HR interno è stato acquisito e non sono disponibili valutazioni causali complete. Le autorizzazioni e la raccolta avverranno solo con la collaborazione dei soggetti coinvolti e le garanzie etiche/privacy richieste. [MASTERFILE](MASTERFILE.md).
+
+## Contatti alle imprese per la verifica empirica (30 novembre 2026)
+- [Registro di 11 canali aziendali e istituzionali, senza invii dichiarati](ricerca-valutativa/CONTATTI-AZIENDE.json)
+- [Piano contatti e modelli di lettere IT/EN](ricerca-valutativa/PIANO-CONTATTI-E-LETTERE.md)
+
+Nessuna email risulta inviata e nessuna autorizzazione o dato interno acquisito. I contatti saranno attivati tramite account istituzionale e accordi di ricerca verificati. [MASTERFILE](MASTERFILE.md).
