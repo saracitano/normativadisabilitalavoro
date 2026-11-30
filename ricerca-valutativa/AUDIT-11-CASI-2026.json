@@ -1,0 +1,367 @@
+{
+  "title": "Matrice di audit delle evidenze aziendali",
+  "snapshot": "2026-11-30",
+  "scope": "11 programmi/casi con possibile sovrapposizione fra partnership",
+  "evidence_tiers": {
+    "P0": "documento aziendale o istituzionale che descrive la pratica",
+    "P1": "documentazione amministrativa interna verificata del processo",
+    "P2": "esiti di coorte verificabili con denominatori e follow-up",
+    "P3": "valutazione con confronto metodologicamente appropriato",
+    "P4": "replica o valutazione indipendente"
+  },
+  "current_limit": "Solo P0 per i casi censiti; nessuna valutazione di impatto certificata.",
+  "records": [
+    {
+      "case_id": "ALSTOM",
+      "company": "Alstom Italia",
+      "program": "Neurodiversity at Work",
+      "public_sources": [
+        {
+          "url": "https://www.unife.org/wp-content/uploads/2026/10/UNIFE-Diversity-Inclusion-in-the-Industry-Report.pdf",
+          "role": "fonte_precedentemente_censita",
+          "type": "rapporto_associazione_di_settore"
+        }
+      ],
+      "what_source_supports": "Rapporto UNIFE sul settore ferroviario con descrizione del programma Alstom; richiede estrazione e verifica distinta del singolo dato numerico.",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "risultato_dichiarato_senza_coorte_completa",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "NOKIA",
+      "company": "Nokia Solutions and Networks Italia",
+      "program": "Isola Formativa Vimercate",
+      "public_sources": [
+        {
+          "url": "https://www.provincia.mb.it/novita/archivio/Nokia-abbraccia-il-progetto-Isola-Formativa/",
+          "role": "fonte_precedentemente_censita",
+          "type": "ente_pubblico_territoriale"
+        }
+      ],
+      "what_source_supports": "La Provincia documenta l'inaugurazione dell'isola formativa per disabilità dello spettro autistico.",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "STM",
+      "company": "STMicroelectronics Italia",
+      "program": "Isola Formativa / Ciclofficina Agrate Brianza",
+      "public_sources": [
+        {
+          "url": "https://www.provincia.mb.it/novita/archivio/Confermata-Isola-Formativa-per-tirocinanti-con-disabilita/",
+          "role": "fonte_precedentemente_censita",
+          "type": "ente_pubblico_territoriale"
+        }
+      ],
+      "what_source_supports": "La Provincia documenta Isola Formativa, ciclofficina, rinnovo accordo e raddoppio degli spazi; i tirocini non equivalgono a un rapporto di lavoro stabile.",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "QVC",
+      "company": "QVC Italia",
+      "program": "Isola Formativa Brugherio",
+      "public_sources": [
+        {
+          "url": "https://www.provincia.mb.it/novita/archivio/Nokia-abbraccia-il-progetto-Isola-Formativa/",
+          "role": "fonte_precedentemente_censita",
+          "type": "ente_pubblico_territoriale_indiretto"
+        }
+      ],
+      "what_source_supports": "La Provincia richiama l'Isola Formativa QVC tra i precedenti programmi territoriali.",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "SAP",
+      "company": "SAP",
+      "program": "Autism at Work / Neuroinclusion",
+      "public_sources": [
+        {
+          "url": "https://jobs.sap.com/en/life-at-sap/inclusion/neuroinclusion/",
+          "role": "fonte_precedentemente_censita",
+          "type": "azienda"
+        }
+      ],
+      "what_source_supports": "programma dedicato dal 2013; canale di reclutamento neuroinclusivo; supporto ai candidati; accomodamenti di intervista; community e supporto aziendale",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "MICROSOFT",
+      "company": "Microsoft",
+      "program": "Neurodiversity Hiring Program",
+      "public_sources": [
+        {
+          "url": "https://careers.microsoft.com/v2/global/en/neurodiversity.html",
+          "role": "fonte_precedentemente_censita",
+          "type": "azienda"
+        }
+      ],
+      "what_source_supports": "Il percorso comprende extended interview, preparazione, incontri con recruiter, job coach e lavoratori già inseriti.",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "EY",
+      "company": "EY Polonia",
+      "program": "Neurodiversity Center of Excellence",
+      "public_sources": [
+        {
+          "url": "https://www.ey.com/en_pl/about-us/corporate-responsibility/neurodiversity-center-of-excellence-at-ey-poland",
+          "role": "fonte_precedentemente_censita",
+          "type": "azienda"
+        }
+      ],
+      "what_source_supports": "EY riferisce adattamenti ai processi e 8 lavoratori nel Centro di eccellenza, con 4 ulteriori ingressi annunciati; assunzioni a una data non equivalgono a coorte longitudinale.",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "risultato_dichiarato_senza_coorte_completa",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "AUTICON",
+      "company": "auticon Italia",
+      "program": "Consulenza IT e Coaching-as-a-Service",
+      "public_sources": [
+        {
+          "url": "https://auticon.com/it/servizi-di-neuroinclusione/job-coaching/",
+          "role": "fonte_precedentemente_censita",
+          "type": "azienda"
+        }
+      ],
+      "what_source_supports": "impiego consulenti IT autistici; job coach dedicati; mediazione con manager e clienti; supporto alla comunicazione e gestione aspettative; assistenza continuativa durante il rapporto lavorativo",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "ENEL",
+      "company": "Enel Italia",
+      "program": "Energie FormidAbili / DEIB",
+      "public_sources": [
+        {
+          "url": "https://corporate.enel.it/carriere/valori-aziendali-deib-inclusione-diversita",
+          "role": "fonte_precedentemente_censita",
+          "type": "azienda"
+        }
+      ],
+      "what_source_supports": "programma avviato nel 2024 per persone con disabilità e bassa occupabilità; partnership con AIPD, Ability Garden e UILDM; tutor aziendale; referente associazione partner; monitoraggio e incontri di ascolto; policy DEIB dicembre 2024",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "SPECIALISTERNE",
+      "company": "Specialisterne Italia",
+      "program": "Academies e inclusione professionale",
+      "public_sources": [
+        {
+          "url": "https://specialisterneitalia.com/academies/",
+          "role": "fonte_precedentemente_censita",
+          "type": "soggetto_organizzatore"
+        }
+      ],
+      "what_source_supports": "partecipazione azienda partner alla selezione; formazione tecnica specifica per professione; training su competenze socio-lavorative; preparazione del team aziendale; possibilità di certificazione o contratto con Specialisterne secondo programma; job coaching",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    },
+    {
+      "case_id": "SALESFORCE",
+      "company": "Salesforce Academy in partenariato con Specialisterne",
+      "program": "Salesforce Academy",
+      "public_sources": [
+        {
+          "url": "https://specialisterneitalia.com/in-partenza-una-nuova-salesforce-academy/",
+          "role": "fonte_precedentemente_censita",
+          "type": "organizzatore_partner"
+        }
+      ],
+      "what_source_supports": "academy gratuita online 16 settimane per persone autistiche; formazione developer/administrator/marketer; certificazione nelle edizioni pertinenti; coaching durante relazione di lavoro secondo modello Specialisterne",
+      "status_of_practice": "descritta_in_fonte_pubblica",
+      "public_outcome_level": "programma_o_processo_documentato",
+      "impact_validated": false,
+      "internal_documents_verified": false,
+      "longitudinal_employee_data_verified": false,
+      "independent_worker_interviews_verified": false,
+      "required_documents": [
+        "protocollo del programma, periodo di applicazione e reparti coinvolti",
+        "eleggibilità dei partecipanti e flusso candidati → selezionati → formati → assunti",
+        "contratti e conteggi aggregati verificati per coorte",
+        "permanenza a 6, 12, 24 mesi con denominatori e data di censura",
+        "mansioni, intensità e tempi degli interventi attuati",
+        "criteri di valutazione e risultati di carriera aggregati",
+        "procedure di privacy, reclutamento ricerca e governance",
+        "documentazione delle eventuali valutazioni esterne"
+      ],
+      "data_access": "non_disponibile_nel_repository",
+      "evidence_gap": "non sono disponibili dataset primari comparabili né valutazioni indipendenti longitudinali",
+      "reviewer_note": "Non trasformare una descrizione pubblica in audit interno o prova causale."
+    }
+  ]
+}
