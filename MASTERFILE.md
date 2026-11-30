@@ -229,3 +229,17 @@ Ricerca **mixed methods longitudinale** con fase zero metodologica e componenti 
 - Programmare una revisione scientifica periodica della matrice, distinta dalla sorveglianza normativa.
 
 **Registro integrazione:** 2026-11-30 — avviata mappa sistematica e prudente delle evidenze empiriche, Critic metodologico, indicatori e proposta valutativa. I file sono pubblicati nel repository; il corpus di studi non è esaustivo e nessun impatto aziendale è certificato.
+
+## 13. Approfondimento sulle buone pratiche aziendali (30 novembre 2026)
+
+È stata integrata una **relazione scientifica e operativa ampliata** con un repertorio di **24 buone pratiche**, consultabile in [aziende/RELAZIONE-BUONE-PRATICHE-2026.md](aziende/RELAZIONE-BUONE-PRATICHE-2026.md), e il relativo [dataset strutturato](aziende/buone_pratiche.json) con [Critic](aziende/critic_buone_pratiche.py).
+
+**Aree:** analisi della mansione; annunci e selezione accessibile; accomodamenti; servizi e collocamento mirato; onboarding; tutoraggio; coaching; comunicazione; carico sensoriale; flessibilità; tecnologie assistive; formazione manager; mentoring; progressione; privacy; reinserimento; misurazione longitudinale; co-progettazione; academy; filiera inclusiva; sicurezza e gestione IA nel lavoro.
+
+**Tre nuovi casi descritti, oltre ai quattro precedenti:** SAP (Autism at Work / Neuroinclusion), auticon Italia (job coaching e consulenza IT) ed Enel Italia (recruiting e tutoraggio con partner del Terzo settore). Gli esempi si fondano su documentazione pubblica degli stessi soggetti. **Nessuno dei sette casi costituisce automaticamente una valutazione causale indipendente di impatto**.
+
+**Standard del Critic:** distinguere fondamento giuridico, procedura progettata, attuazione documentata, esito quantitativo e qualità delle prove; non dichiarare una pratica obbligatoria per tutti né efficace senza indicatori affidabili e confronto appropriato. Le 24 schede sono raccomandazioni operative da contestualizzare e verificare. Le fonti esterne metodologiche includono Commissione europea 2024, ILO 2016, Ministero del Lavoro DM43/2022, JAN (come riferimento tecnico USA, non diritto italiano).
+
+**Stato:** file pubblicati, collegamenti interni del repertorio verificati, esecuzione dei test in GitHub Actions non confermata. Prossimo sviluppo: valutazione normativa per articolo/comma, esiti longitudinali e validazione delle pratiche in imprese italiane.
+
+**Registro 2026-11-30:** aggiunti 24 protocolli operativi e tre ulteriori esperienze aziendali documentali.
