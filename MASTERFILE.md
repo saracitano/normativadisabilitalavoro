@@ -174,3 +174,29 @@ Conservare URL **puntuali** degli atti, non soltanto la homepage dell'ente. Quan
 
 ## 10. Copia sul PC Windows
 Vedi [istruzioni di clonazione e sincronizzazione](docs/CLONARE-SU-WINDOWS.md). La copia locale è una *clone* Git; per scaricare aggiornamenti usare `git pull` quando non si hanno modifiche locali non salvate. Per inviare modifiche a GitHub servono accesso e permessi.
+
+## 11. Modulo aziende: dalle disposizioni alle azioni (30 novembre 2026)
+
+**Nuovo componente implementato nel repository:** [catalogo delle pratiche](aziende/pratiche.json), [documentazione e fonti](aziende/README.md), [Critic operativo](aziende/critic_pratiche.py) e [ricerca delle pratiche](aziende/search.py).
+
+### Copertura attuale
+- **16 azioni operative** distribuite in selezione, inserimento, permanenza, reinserimento, formazione, carriera e governance.
+- **12 riferimenti normativi** collegati alle azioni; richiedono controllo specifico su versione, articoli e destinatari.
+- **4 casi documentati**: Alstom, Nokia, Salesforce/Specialisterne e modello Specialisterne.
+- **Test software** aggiunti in [tests/test_aziende.py](tests/test_aziende.py) e [tests/test_aziende_search.py](tests/test_aziende_search.py). L'esecuzione CI va verificata in GitHub Actions.
+
+### Criterio fondamentale
+Ogni pratica reca una classe: **obbligo giuridico**, **obbligo condizionato**, **procedura normata**, **possibile attuazione di obbligo** oppure **buona prassi volontaria**. Le classi sono ipotesi redazionali da validare giuridicamente; **la presenza di una pratica non prova efficacia o obbligatorietà universale**. Le schede aziendali distinguono azioni descritte da assunzioni realmente documentate e risultati soltanto previsti.
+
+### Workflow scientifico e operativo
+**Norma → disposizione e requisiti → azione aziendale → evidenza del caso → indicatori → Critic → revisione.** Il Critic controlla collegamenti interni ed evidenze minime; non certifica la vigenza delle norme né la robustezza empirica degli interventi. Le fonti guida includono Ministero del Lavoro (linee guida e buone prassi), Commissione europea (accomodamenti ragionevoli 2024), ILO, INAIL e descrizioni documentali di casi reali.
+
+### Priorità successive
+1. Trasformare i rinvii generali in citazioni **di singolo articolo e comma verificati a una data**.
+2. Integrare ulteriori casi aziendali italiani con documenti primari e distinguere risultati misurati da attività dichiarate.
+3. Definire indicatori per assunzione, permanenza, sviluppo, accomodamenti, partecipazione e qualità dei supporti, senza dati personali.
+4. Collegare la ricerca delle pratiche all'interfaccia NeuroLex e alla verifica normativa del Critic.
+5. Convalidare con specialisti di diritto del lavoro la classificazione degli obblighi.
+
+### Registro integrazioni
+- **2026-11-30:** integrato il modulo aziende con 16 azioni, 12 riferimenti normativi, 4 casi, Critic e ricerca; stato: codice pubblicato, test non ancora certificati come eseguiti.
