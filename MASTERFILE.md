@@ -271,3 +271,15 @@ Ricerca **mixed methods longitudinale** con fase zero metodologica e componenti 
 **Attività aperte:** contattare imprese per autorizzazioni; ricevere report interni aggregati; costituire coorti; svolgere interviste volontarie indipendenti; eseguire verifiche longitudinali e analisi. Sono dipendenze esterne, non completate in chat.
 
 **Registro 2026-11-30:** verificata la documentazione pubblica per casi prioritari e pubblicato pacchetto completo per la fase empirica, senza inventare esiti.
+
+## 16. Attivazione contatti aziendali per verifica empirica (30 novembre 2026)
+
+**Stato certo:** creata [anagrafica di 11 contatti organizzativi](ricerca-valutativa/CONTATTI-AZIENDE.json) e [piano operativo con lettere IT/EN](ricerca-valutativa/PIANO-CONTATTI-E-LETTERE.md). I contatti prioritari hanno riferimenti istituzionali verificabili: Provincia Monza Brianza/Piano LIFT `info.piano-lift@provincia.mb.it`; Specialisterne Italia `contatto.it@specialisterne.com`; auticon Italia tramite modulo contatti ufficiale. Per gli altri soggetti sono indicati i canali web istituzionali senza inventare email dei responsabili.
+
+**Nessun invio effettuato**, nessuna risposta acquisita, nessun accesso a documenti privati e nessuna autorizzazione alla ricerca concessa. La connessione a un servizio di email e l'effettivo invio istituzionale sono prerequisiti per l'invio; contatti e allegati devono essere attribuiti al referente scientifico dell'ente e conformi ai processi di autorizzazione.
+
+**Richieste previste:** nominativo professionale/referente programma (solo mediante canale autorizzato), incontro introduttivo, protocolli e documenti condivisibili, disponibilità a dati aggregati di coorte e interviste volontarie condotte separatamente da HR. La raccolta dati effettiva non può partire prima di accordi, valutazione etica e privacy, ruoli e basi giuridiche definiti.
+
+**Continuità:** quando sarà effettivamente inviato un messaggio, aggiornare stato e data *solo con evidenza di invio*; conservare eventuali messaggi privati fuori dal repository pubblico. Il campione di 11 contatti non è un censimento nazionale rappresentativo.
+
+**Registro 2026-11-30:** pubblicati canali ufficiali di contatto, piano di ingaggio, richieste documentali e modelli di lettere. In attesa dell'azione di contatto tramite posta istituzionale.
