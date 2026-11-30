@@ -75,3 +75,10 @@ La prima release indicizza **33 schede di articoli** per L. 68/1999 e D.Lgs. 216
 - [Ricerca delle azioni operative](aziende/search.py)
 
 Esempio: `python3 -m aziende.search "accomodamenti"`; esito informativo e non certificazione giuridica. La fonte normativa, la prova della pratica aziendale e il suo impatto sono verifiche distinte. Aggiornamento di continuità in [MASTERFILE.md](MASTERFILE.md).
+
+## Evidenze di efficacia delle pratiche aziendali (30 novembre 2026)
+- [Rapporto scientifico e disegno valutativo](aziende/VALUTAZIONE-EFFICACIA.md)
+- [Matrice strutturata di 9 contributi e 12 indicatori](aziende/evidenze.json)
+- [Critic della robustezza metodologica](aziende/critic_efficacia.py)
+
+Le revisioni e i dati aziendali non costituiscono automaticamente prova causale. Il modulo non attribuisce a nessuna delle quattro imprese un'efficacia indipendente non documentata. [Continuità del progetto](MASTERFILE.md).
