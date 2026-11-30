@@ -89,3 +89,9 @@ Le revisioni e i dati aziendali non costituiscono automaticamente prova causale.
 - [Critic delle buone pratiche](aziende/critic_buone_pratiche.py)
 
 Tre nuovi casi (SAP, auticon Italia, Enel Italia) integrano i quattro già censiti. La verifica di esiti e la vigenza delle singole disposizioni sono ancora attività distinte da completare. [MASTERFILE](MASTERFILE.md).
+
+## Censimento di pratiche effettivamente documentate (30 novembre 2026)
+- [Registro di 11 programmi/casi con azioni specifiche, fonti ed esiti](aziende/PRATICHE-EFFETTIVAMENTE-DOCUMENTATE-2026.json)
+- [Repertorio delle 24 buone pratiche proposte](aziende/buone_pratiche.json)
+
+**Distinzione:** pratica dichiarata ≠ pratica indipendentemente verificata ≠ efficacia dimostrata; un caso in partnership può sovrapporsi a un altro. [Quadro di continuità](MASTERFILE.md).
