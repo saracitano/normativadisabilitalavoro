@@ -1,0 +1,542 @@
+{
+  "updated": "2026-11-30",
+  "status": "repertorio di proposte operative e prassi documentate; nessuna certificazione di efficacia né di vigenza",
+  "sources": {
+    "EU2024": {
+      "title": "European Commission, Reasonable accommodation at work: Guidance and good practice",
+      "url": "https://op.europa.eu/webpub/empl/reasonable-accommodation-at-work/en/",
+      "type": "linee_guida"
+    },
+    "ILO2016": {
+      "title": "ILO, Promoting diversity and inclusion through workplace adjustments",
+      "url": "https://www.ilo.org/publications/promoting-diversity-and-inclusion-through-workplace-adjustments-practical",
+      "type": "guida_pratica"
+    },
+    "IT2022": {
+      "title": "Ministero del Lavoro, Linee guida collocamento mirato, DM 43/2022",
+      "url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-ministeriale-n.-43-dell11-marzo-2022",
+      "type": "atto_amministrativo"
+    },
+    "JAN": {
+      "title": "Job Accommodation Network, Workplace Accommodation Toolkit (USA)",
+      "url": "https://askjan.org/toolkit/",
+      "type": "guida_pratica_non_italiana"
+    },
+    "SAP": {
+      "title": "SAP, Neuroinclusion at SAP",
+      "url": "https://jobs.sap.com/en/life-at-sap/inclusion/neuroinclusion/",
+      "type": "autodescrizione_azienda"
+    },
+    "AUTICON": {
+      "title": "auticon Italia, servizi e job coaching",
+      "url": "https://auticon.com/it/servizi-di-neuroinclusione/",
+      "type": "autodescrizione_azienda"
+    },
+    "ENEL": {
+      "title": "Enel Italia, Valore dell'inclusione e azioni per la DEIB",
+      "url": "https://corporate.enel.it/carriere/valori-aziendali-deib-inclusione-diversita",
+      "type": "autodescrizione_azienda"
+    }
+  },
+  "practices": [
+    {
+      "id": "BP01",
+      "name": "Analisi del posto e corrispondenza persona-mansione",
+      "phase": "preselezione",
+      "responsible": "HR, responsabile funzione, persona, CPI ove necessario",
+      "procedure": "Scomporre mansione in attività essenziali, richieste modificabili e barriere; concordare obiettivi e strumenti anziché usare stereotipi diagnostici.",
+      "evaluation": "Scheda mansione; barriera/facilitatore; decisione documentata; riscontro persona.",
+      "related_action_ids": [
+        "AZ02"
+      ],
+      "norm_refs": [
+        "L68-1999",
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "EU2024",
+        "IT2022"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP02",
+      "name": "Annunci accessibili e requisiti essenziali espliciti",
+      "phase": "recruiting",
+      "responsible": "HR e recruiter",
+      "procedure": "Scrivere annunci in linguaggio chiaro, indicare solo competenze necessarie, evitare requisiti sociali vaghi, comunicare come chiedere accomodamenti.",
+      "evaluation": "Tasso completamento domanda; segnalazioni di accessibilità; risposte alle richieste.",
+      "related_action_ids": [
+        "AZ03"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "EU2024",
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP03",
+      "name": "Colloquio strutturato e prove di lavoro pertinenti",
+      "phase": "selezione",
+      "responsible": "HR, manager, candidato",
+      "procedure": "Fornire agenda e informazioni; usare domande comparabili, possibilità di prove pratiche, pause e modalità alternative compatibili con funzione.",
+      "evaluation": "Valutazioni per competenza; accomodamenti; drop-out; feedback candidati.",
+      "related_action_ids": [
+        "AZ04"
+      ],
+      "norm_refs": [
+        "DLGS216-2003",
+        "DIR2000-78"
+      ],
+      "source_refs": [
+        "EU2024",
+        "SAP"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP04",
+      "name": "Canale riservato per richieste di accomodamento",
+      "phase": "selezione_permanenza",
+      "responsible": "HR, referente inclusione, DPO",
+      "procedure": "Raccogliere soltanto informazioni necessarie per identificare la barriera; discutere opzioni e tempi evitando divulgazioni non autorizzate.",
+      "evaluation": "Tempo risposta; percentuale richieste valutate; reclami privacy.",
+      "related_action_ids": [
+        "AZ08",
+        "AZ13"
+      ],
+      "norm_refs": [
+        "DLGS216-2003",
+        "REG2016-679"
+      ],
+      "source_refs": [
+        "EU2024",
+        "JAN"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP05",
+      "name": "Raccordo personalizzato con servizi e collocamento mirato",
+      "phase": "accesso",
+      "responsible": "HR, CPI, servizi, persona",
+      "procedure": "Attivare job matching, convenzioni e supporti quando sussistono requisiti previsti dalla normativa; definire un unico referente.",
+      "evaluation": "Posizioni analizzate; inserimenti; durata impiego; tempi intermediazione.",
+      "related_action_ids": [
+        "AZ01",
+        "AZ05"
+      ],
+      "norm_refs": [
+        "L68-1999",
+        "DM43-2022"
+      ],
+      "source_refs": [
+        "IT2022"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP06",
+      "name": "Onboarding prevedibile 30-60-90 giorni",
+      "phase": "ingresso",
+      "responsible": "manager, tutor, persona",
+      "procedure": "Agenda di ingresso, priorità, guida ai sistemi, istruzioni scritte, check-in regolari e verifica con persona degli adattamenti.",
+      "evaluation": "Completamento piano; soddisfazione ingresso; richieste risolte.",
+      "related_action_ids": [
+        "AZ06"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "EU2024",
+        "SAP"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP07",
+      "name": "Tutor aziendale e referente esterno coordinati",
+      "phase": "ingresso_permanenza",
+      "responsible": "HR, tutor, ETS, persona",
+      "procedure": "Chiarire ruoli, disponibilità e confidenzialità; costruire rete di sostegno senza sostituire autonomia decisionale della persona.",
+      "evaluation": "Incontri svolti; autonomia; permanenza; esperienza dei lavoratori.",
+      "related_action_ids": [
+        "AZ06",
+        "AZ07",
+        "AZ16"
+      ],
+      "norm_refs": [
+        "DM43-2022",
+        "L68-1999"
+      ],
+      "source_refs": [
+        "ENEL",
+        "IT2022"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP08",
+      "name": "Job coaching sul posto di lavoro",
+      "phase": "ingresso_permanenza",
+      "responsible": "job coach, persona, manager",
+      "procedure": "Mediazione aspettative e comunicazione, pianificazione attività, follow-up, revisione e progressiva riduzione supporti quando desiderata.",
+      "evaluation": "Obiettivi raggiunti; feedback; permanenza; ore e costo supporto.",
+      "related_action_ids": [
+        "AZ07"
+      ],
+      "norm_refs": [
+        "L68-1999",
+        "DM43-2022"
+      ],
+      "source_refs": [
+        "AUTICON",
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP09",
+      "name": "Comunicazione esplicita e gestione del feedback",
+      "phase": "tutto_ciclo",
+      "responsible": "manager, team, persona",
+      "procedure": "Ordini di lavoro univoci, verbali sintetici delle riunioni, priorità scritte, feedback specifico e tempi di chiarimento.",
+      "evaluation": "Errori attribuibili ad ambiguità; chiarezza percepita; stress riferito.",
+      "related_action_ids": [
+        "AZ08",
+        "AZ11"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "JAN",
+        "EU2024"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP10",
+      "name": "Gestione del carico sensoriale personalizzata",
+      "phase": "permanenza",
+      "responsible": "persona, facility, manager",
+      "procedure": "Valutare rumore, illuminazione, densità di interazioni e possibilità di postazioni tranquille; sperimentare solo modifiche concordate.",
+      "evaluation": "Barriere segnalate e risolte; carico percepito; sostenibilità.",
+      "related_action_ids": [
+        "AZ08"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "JAN",
+        "EU2024"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP11",
+      "name": "Flessibilità di orari, pause e luogo di lavoro",
+      "phase": "permanenza",
+      "responsible": "manager, HR, persona",
+      "procedure": "Valutare orari flessibili, pause pianificate o lavoro ibrido in relazione a mansione, normativa e accordi aziendali.",
+      "evaluation": "Assenteismo; concentrazione percepita; continuità; soddisfazione.",
+      "related_action_ids": [
+        "AZ08"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "EU2024",
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP12",
+      "name": "Tecnologie assistive e processi digitali accessibili",
+      "phase": "permanenza",
+      "responsible": "IT, HR, persona",
+      "procedure": "Testare strumenti di organizzazione, lettura, speech-to-text e checklist, verificando accessibilità, sicurezza e reale utilità.",
+      "evaluation": "Usabilità; tempi attività; problemi tecnici; adattamenti richiesti.",
+      "related_action_ids": [
+        "AZ09"
+      ],
+      "norm_refs": [
+        "DLGS216-2003",
+        "REG2016-679"
+      ],
+      "source_refs": [
+        "JAN"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP13",
+      "name": "Sensibilizzazione pratica dei manager",
+      "phase": "governance",
+      "responsible": "HR, dirigenti, formatori",
+      "procedure": "Formazione su barriere concrete, dialogo sugli accomodamenti, gestione rispettosa del team, privacy ed errori frequenti.",
+      "evaluation": "Capacità applicative misurate; richieste gestite; esiti team.",
+      "related_action_ids": [
+        "AZ11"
+      ],
+      "norm_refs": [
+        "DLGS216-2003",
+        "DM43-2022"
+      ],
+      "source_refs": [
+        "EU2024",
+        "ENEL"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP14",
+      "name": "Comunità di pratica e mentoring tra pari",
+      "phase": "permanenza",
+      "responsible": "colleghi, persona, HR",
+      "procedure": "Mentoring volontario, peer network con accesso non coercitivo e supporto alla socializzazione professionale rispettoso dei confini.",
+      "evaluation": "Senso di appartenenza; adesione; feedback; permanenza.",
+      "related_action_ids": [
+        "AZ07",
+        "AZ11"
+      ],
+      "norm_refs": [
+        "DM43-2022"
+      ],
+      "source_refs": [
+        "SAP"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP15",
+      "name": "Carriere e formazione con accesso equo",
+      "phase": "sviluppo",
+      "responsible": "manager, HR, persona",
+      "procedure": "Valutare accessibilità di corsi, performance review trasparenti, obiettivi professionalmente rilevanti e pari opportunità di promozione.",
+      "evaluation": "Ore formazione; promozioni; progressione salariale; equità percepita.",
+      "related_action_ids": [
+        "AZ12"
+      ],
+      "norm_refs": [
+        "DLGS216-2003",
+        "DIR2000-78"
+      ],
+      "source_refs": [
+        "EU2024",
+        "SAP"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP16",
+      "name": "Riesame partecipativo degli accomodamenti",
+      "phase": "permanenza",
+      "responsible": "persona, HR, referente",
+      "procedure": "Riesami periodici e quando cambiano compiti; documentare esiti e possibili alternative senza attribuire la diagnosi a colleghi.",
+      "evaluation": "Tempo implementazione; efficacia riferita; modifiche completate.",
+      "related_action_ids": [
+        "AZ14"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "EU2024",
+        "JAN"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP17",
+      "name": "Reinserimento dopo evento o peggioramento delle condizioni",
+      "phase": "rientro",
+      "responsible": "persona, azienda, medico competente ove previsto, servizi INAIL",
+      "procedure": "Valutare mansione, adattamenti o riqualificazione sulla base della disciplina applicabile e dei supporti disponibili.",
+      "evaluation": "Rientri stabili; permanenza; mansioni compatibili.",
+      "related_action_ids": [
+        "AZ10"
+      ],
+      "norm_refs": [
+        "L190-2014",
+        "DLGS81-2008"
+      ],
+      "source_refs": [
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP18",
+      "name": "Procedure antidiscriminatorie, segnalazioni e protezione da ritorsioni",
+      "phase": "governance",
+      "responsible": "HR, legal, compliance",
+      "procedure": "Definire canali riservati, tempi di gestione e correzione di processi iniqui; esaminare le segnalazioni indipendentemente da valutazioni disciplinari.",
+      "evaluation": "Segnalazioni gestite; tempi; risoluzioni; prevenzione recidive.",
+      "related_action_ids": [
+        "AZ11",
+        "AZ13"
+      ],
+      "norm_refs": [
+        "DLGS216-2003"
+      ],
+      "source_refs": [
+        "EU2024"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP19",
+      "name": "Indicatori di qualità e permanenza, non solo assunzioni",
+      "phase": "misurazione",
+      "responsible": "HR analytics, ricerca, rappresentanza",
+      "procedure": "Misurare assunzione, stabilità 6/12 mesi, accomodamenti realizzati, promozioni, sicurezza psicologica, costi e abbandoni; analizzare dati aggregati.",
+      "evaluation": "K01-K12; reporting aggregato, confronto nel tempo.",
+      "related_action_ids": [
+        "AZ14"
+      ],
+      "norm_refs": [
+        "REG2016-679"
+      ],
+      "source_refs": [
+        "EU2024",
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP20",
+      "name": "Co-progettazione con lavoratori e valutazione delle pratiche",
+      "phase": "governance",
+      "responsible": "persona interessata, rappresentanze, manager, ricercatori",
+      "procedure": "Consultare in modo accessibile; sperimentare la pratica, raccogliere esiti e migliorare; evitare obbligo di disclosure diagnostica.",
+      "evaluation": "Partecipazione volontaria; barriere ridotte; soddisfazione; audit processi.",
+      "related_action_ids": [
+        "AZ02",
+        "AZ14"
+      ],
+      "norm_refs": [
+        "DLGS216-2003",
+        "REG2016-679"
+      ],
+      "source_refs": [
+        "EU2024",
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP21",
+      "name": "Programma di academy con assunzioni effettive tracciate",
+      "phase": "formazione",
+      "responsible": "HR, ente formazione, manager",
+      "procedure": "Rilevare iscritti, completamenti, assunzioni retribuite, tempi e permanenza; non contare tirocini come posti stabili.",
+      "evaluation": "Completamento; assunzioni; permanenza 6/12 mesi.",
+      "related_action_ids": [
+        "AZ15"
+      ],
+      "norm_refs": [
+        "L68-1999",
+        "DM43-2022"
+      ],
+      "source_refs": [
+        "SAP"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP22",
+      "name": "Appalti e filiera inclusiva verificabile",
+      "phase": "governance",
+      "responsible": "procurement, compliance, fornitori",
+      "procedure": "Valutare criteri trasparenti di inclusione, accessibilità e indicatori nelle relazioni con fornitori senza presumere obblighi universali.",
+      "evaluation": "Fornitori coinvolti; criteri verificati; risultati lavoro.",
+      "related_action_ids": [
+        "AZ16"
+      ],
+      "norm_refs": [
+        "L68-1999"
+      ],
+      "source_refs": [
+        "EU2024"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP23",
+      "name": "Accessibilità delle emergenze e sicurezza individualizzata",
+      "phase": "sicurezza",
+      "responsible": "RSPP, medico competente ove previsto, persona, manager",
+      "procedure": "Valutare rischi effettivi e misure di emergenza accessibili senza profilazione automatica; usare il quadro del D.Lgs.81/2008.",
+      "evaluation": "Prove di emergenza; valutazione rischi; criticità risolte.",
+      "related_action_ids": [
+        "AZ09"
+      ],
+      "norm_refs": [
+        "DLGS81-2008"
+      ],
+      "source_refs": [
+        "ILO2016"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    },
+    {
+      "id": "BP24",
+      "name": "Governance dei sistemi IA in selezione e performance",
+      "phase": "tecnologia_governance",
+      "responsible": "DPO, HR, IT, legal, lavoratori",
+      "procedure": "Mappare sistemi utilizzati, categorie di rischio, dati trattati, supervisione, possibili discriminazioni e date applicative delle norme UE.",
+      "evaluation": "Inventario; audit equità; contestazioni; supervisione umana.",
+      "related_action_ids": [
+        "AZ03",
+        "AZ12",
+        "AZ13"
+      ],
+      "norm_refs": [
+        "REG2024-1689",
+        "REG2016-679"
+      ],
+      "source_refs": [
+        "EU2024"
+      ],
+      "assessment": "raccomandazione_operativa_da_valutare"
+    }
+  ],
+  "additional_cases": [
+    {
+      "id": "CASE-SAP",
+      "company": "SAP",
+      "initiative": "Autism at Work / Neuroinclusion",
+      "what_is_documented": "Il programma attivo dal 2013 descrive hiring inclusivo, accomodamenti e supporto professionale; SAP cita temi del colloquio anticipati e buddy per nuovi assunti.",
+      "source": "https://jobs.sap.com/en/life-at-sap/inclusion/neuroinclusion/",
+      "classification": "documentazione_aziendale",
+      "independent_effectiveness": false
+    },
+    {
+      "id": "CASE-AUTICON",
+      "company": "auticon Italia",
+      "initiative": "Job coaching e consulenza IT a maggioranza autistica",
+      "what_is_documented": "Coach di supporto ai consulenti neurodivergenti e ai team dei clienti, con mediazione comunicativa e organizzativa.",
+      "source": "https://auticon.com/it/servizi-di-neuroinclusione/",
+      "classification": "documentazione_aziendale",
+      "independent_effectiveness": false
+    },
+    {
+      "id": "CASE-ENEL",
+      "company": "Enel Italia",
+      "initiative": "DEIB e recruiting con associazioni del Terzo settore",
+      "what_is_documented": "Policy DEIB e programmi con associazioni, tutor aziendale, referente del partner e ascolto dedicato.",
+      "source": "https://corporate.enel.it/carriere/valori-aziendali-deib-inclusione-diversita",
+      "classification": "documentazione_aziendale",
+      "independent_effectiveness": false
+    }
+  ]
+}
