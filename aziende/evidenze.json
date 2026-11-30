@@ -1,0 +1,483 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "research_method": "rapid_evidence_map_non_revisione_sistematica_esaustiva",
+  "limitations": "Studi secondari con possibile sovrapposizione di campioni; nessun pooling, nessun GRADE formale, nessuna valutazione individuale del rischio di bias per studi primari",
+  "studies": [
+    {
+      "id": "EV01",
+      "title": "Supported employment: Meta-analysis and review of randomized controlled trials of individual placement and support",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30785954/",
+      "design": "meta_analisi_RCT",
+      "population": "persone con disturbi mentali; non esclusivamente neurodivergenti",
+      "intervention": "Individual Placement and Support (IPS)",
+      "outcomes": [
+        "impiego_competitivo",
+        "tenure",
+        "durata_lavoro",
+        "reddito"
+      ],
+      "quantitative": "RR impiego competitivo 1.63 (IC 95% 1.46–1.82); risultati su durata, permanenza e reddito favorevoli",
+      "limitations": "Popolazioni e interventi non sovrapponibili a tutti i profili di neurodivergenza; trasportabilità limitata",
+      "inference": "causale_nel_contesto_origine",
+      "quality": "moderata",
+      "actions": [
+        "AZ05",
+        "AZ07",
+        "AZ10"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV02",
+      "title": "Workplace Accommodations and Employment Outcomes Among Employees With Autism: A Systematic Review",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12805453/",
+      "design": "revisione_sistematica",
+      "population": "lavoratori autistici",
+      "intervention": "accomodamenti sul lavoro, coaching, supporti relazionali e organizzativi",
+      "outcomes": [
+        "assunzione",
+        "permanenza",
+        "soddisfazione",
+        "produttivita"
+      ],
+      "quantitative": "10 studi empirici inclusi, 2010–2025; risultati eterogenei, associazioni generalmente positive",
+      "limitations": "Eterogeneità metodologica e di misure; piccoli campioni in vari studi, limitata inferenza causale",
+      "inference": "associativa_eterogenea",
+      "quality": "bassa",
+      "actions": [
+        "AZ02",
+        "AZ06",
+        "AZ07",
+        "AZ08",
+        "AZ09",
+        "AZ14"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV03",
+      "title": "Physical workplace adjustments to support neurodivergent workers: A systematic review",
+      "year": 2022,
+      "url": "https://doi.org/10.1111/apps.12431",
+      "design": "revisione_sistematica",
+      "population": "lavoratori neurodivergenti in contesti di lavoro, soprattutto autismo/ADHD",
+      "intervention": "adattamenti fisici/sensoriali dell'ambiente",
+      "outcomes": [
+        "benessere",
+        "prestazione",
+        "permanenza"
+      ],
+      "quantitative": "La revisione non individua studi robusti progettati per testare in isolamento l'efficacia degli adattamenti fisici",
+      "limitations": "Assenza di studi interventistici robusti e interventi combinati non isolabili",
+      "inference": "insufficiente_per_causalita",
+      "quality": "molto_bassa",
+      "actions": [
+        "AZ08",
+        "AZ09"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV04",
+      "title": "Exploring Vocational Training Interventions for Adults With Autism Spectrum Disorders: A Scoping Review",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13053649/",
+      "design": "scoping_review",
+      "population": "adulti autistici",
+      "intervention": "supported employment, formazione professionale, preparazione colloquio, work-based learning",
+      "outcomes": [
+        "competenze_professionali",
+        "accesso_lavoro",
+        "sostenibilita"
+      ],
+      "quantitative": "26 studi 2015–2025; forte variabilità di contesti, intensità e misure",
+      "limitations": "Scoping review: mappa la ricerca, non stima effetti combinati o causalità",
+      "inference": "mappatura_non_causale",
+      "quality": "bassa",
+      "actions": [
+        "AZ04",
+        "AZ05",
+        "AZ06",
+        "AZ07",
+        "AZ15"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV05",
+      "title": "Facilitators and Barriers to Employment of Neurodivergent Individuals: A Systematic Literature Review of Employee and Employer Experiences",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s10803-025-07139-6",
+      "design": "revisione_sistematica_esperienze",
+      "population": "persone neurodivergenti, colleghi, datori",
+      "intervention": "supporto manageriale, riduzione stigma, selezione e accomodamenti",
+      "outcomes": [
+        "inclusione_percepita",
+        "barriere",
+        "esperienze_occupazionali"
+      ],
+      "quantitative": "Sintesi di barriere e facilitatori, senza stima causale unificata",
+      "limitations": "Esperienze qualitative e osservazionali; generalizzabilità limitata",
+      "inference": "qualitativa_descrittiva",
+      "quality": "bassa",
+      "actions": [
+        "AZ03",
+        "AZ04",
+        "AZ07",
+        "AZ11",
+        "AZ12",
+        "AZ14"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV06",
+      "title": "Neurodivergencies in the workplace: a PRISMA systematic review of policy effectiveness and employee well-being",
+      "year": 2026,
+      "url": "https://doi.org/10.1108/PR-03-2026-0443",
+      "design": "revisione_sistematica_configurativa",
+      "population": "lavoratori neurodivergenti; 24 studi 2015–2025",
+      "intervention": "128 unità di politiche/pratiche raggruppate per disegno lavoro, leadership, infrastruttura e cultura",
+      "outcomes": [
+        "stress",
+        "burnout",
+        "inclusione",
+        "sicurezza_psicologica",
+        "prestazione",
+        "permanenza"
+      ],
+      "quantitative": "128 unità mappate; 73.4% associate descrittivamente ad almeno due cluster di esito; NON è un tasso di successo",
+      "limitations": "Prevalenza studi trasversali e concentrazione geografica; unità non indipendenti, nessuna stima causale",
+      "inference": "descrittiva_configurativa",
+      "quality": "bassa",
+      "actions": [
+        "AZ02",
+        "AZ06",
+        "AZ07",
+        "AZ08",
+        "AZ11",
+        "AZ12",
+        "AZ14",
+        "AZ16"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV07",
+      "title": "Employment-related assistive technologies for autistic individuals: A scoping review",
+      "year": 2025,
+      "url": "https://doi.org/10.1177/10522263241312742",
+      "design": "scoping_review",
+      "population": "persone autistiche",
+      "intervention": "tecnologie assistive per formazione e accesso lavoro",
+      "outcomes": [
+        "competenze_preassunzione",
+        "svolgimento_mansioni",
+        "permanenza"
+      ],
+      "quantitative": "30 studi identificati; prevalgono interventi preassunzione e pochi studi su permanenza",
+      "limitations": "Tecnologie eterogenee e scarsa ricerca sugli esiti post-assunzione",
+      "inference": "mappatura_non_causale",
+      "quality": "bassa",
+      "actions": [
+        "AZ04",
+        "AZ09",
+        "AZ15"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV08",
+      "title": "From Jobs to Careers: A Scoping Review of Supported Advancement for Autistic Individuals and People with an Intellectual Disability",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/10522263261449119",
+      "design": "scoping_review",
+      "population": "lavoratori autistici e con disabilità intellettiva",
+      "intervention": "pianificazione di carriera e job coaching",
+      "outcomes": [
+        "progressione",
+        "sviluppo_professionale"
+      ],
+      "quantitative": "15 studi mappati; ostacoli diffusi alla progressione; assenza di stima causale",
+      "limitations": "Evidenze eterogenee e spesso descrittive",
+      "inference": "mappatura_non_causale",
+      "quality": "bassa",
+      "actions": [
+        "AZ07",
+        "AZ12"
+      ],
+      "review_status": "estrazione_preliminare"
+    },
+    {
+      "id": "EV09",
+      "title": "Interventions targeting work-related skills in adults with autism spectrum disorders: A comprehensive literature review",
+      "year": 2024,
+      "url": "https://doi.org/10.1177/10522263241285204",
+      "design": "revisione_sistematica",
+      "population": "adulti autistici",
+      "intervention": "insegnamento competenze professionali e supporti comportamentali",
+      "outcomes": [
+        "competenze_professionali",
+        "mantenimento_competenze",
+        "impiego"
+      ],
+      "quantitative": "44 articoli; 63.6% riporta mantenimento di prestazioni dopo intervento e/o esito in impiego retribuito, NON tasso aggregato di occupazione",
+      "limitations": "Endpoint eterogenei uniti; frequente misurazione di abilità anziché lavoro stabile",
+      "inference": "non_comparativa",
+      "quality": "bassa",
+      "actions": [
+        "AZ06",
+        "AZ07",
+        "AZ15"
+      ],
+      "review_status": "estrazione_preliminare"
+    }
+  ],
+  "indicators": [
+    {
+      "id": "K01",
+      "name": "Tasso di assunzione",
+      "numerator": "candidati assunti con contratto retribuito entro 6 mesi",
+      "denominator": "candidati eleggibili che hanno avviato il percorso",
+      "timing": "baseline;6_mesi",
+      "type": "esito",
+      "disaggregate": "settore;ruolo;dimensione azienda;canale selezione"
+    },
+    {
+      "id": "K02",
+      "name": "Permanenza a 6 e 12 mesi",
+      "numerator": "persone ancora occupate nello stesso impiego a tempo stabilito",
+      "denominator": "persone assunte al tempo 0",
+      "timing": "6_mesi;12_mesi",
+      "type": "esito",
+      "disaggregate": "tipo contratto;intensita supporto"
+    },
+    {
+      "id": "K03",
+      "name": "Durata dell'occupazione",
+      "numerator": "giorni contrattuali retribuiti durante follow-up",
+      "denominator": "persone seguite",
+      "timing": "12_mesi",
+      "type": "esito",
+      "disaggregate": "mansione;tipo contratto"
+    },
+    {
+      "id": "K04",
+      "name": "Qualità del lavoro",
+      "numerator": "punteggio su autonomia, soddisfazione, sicurezza percepita e coerenza mansione",
+      "denominator": "rispondenti allo strumento",
+      "timing": "baseline;3_mesi;6_mesi;12_mesi",
+      "type": "esito_riferito",
+      "disaggregate": "ruolo;setting",
+      "note": "definire strumento e proprietà psicometriche prima del pilota"
+    },
+    {
+      "id": "K05",
+      "name": "Accomodamenti soddisfatti",
+      "numerator": "richieste accolte e realizzate entro termine concordato",
+      "denominator": "richieste ammissibili avanzate e volontariamente registrate",
+      "timing": "mensile",
+      "type": "processo",
+      "disaggregate": "tipologia richiesta senza dati sanitari"
+    },
+    {
+      "id": "K06",
+      "name": "Tempo di realizzazione degli accomodamenti",
+      "numerator": "giorni tra decisione e realizzazione",
+      "denominator": "richieste realizzate",
+      "timing": "continuo",
+      "type": "processo"
+    },
+    {
+      "id": "K07",
+      "name": "Progressione professionale",
+      "numerator": "lavoratori con avanzamento di ruolo, responsabilità o retribuzione",
+      "denominator": "lavoratori seguiti eleggibili alla valutazione",
+      "timing": "12_mesi;24_mesi",
+      "type": "esito"
+    },
+    {
+      "id": "K08",
+      "name": "Benessere e carico sensoriale percepito",
+      "numerator": "variazione di punteggi su questionari scelti e validati",
+      "denominator": "persone con osservazioni confrontabili",
+      "timing": "baseline;3_mesi;6_mesi;12_mesi",
+      "type": "esito_riferito"
+    },
+    {
+      "id": "K09",
+      "name": "Sicurezza psicologica e appartenenza",
+      "numerator": "variazione punteggio su strumento dichiarato",
+      "denominator": "rispondenti con dato comparabile",
+      "timing": "baseline;6_mesi;12_mesi",
+      "type": "esito_riferito"
+    },
+    {
+      "id": "K10",
+      "name": "Implementazione/fedeltà",
+      "numerator": "componenti di intervento effettivamente realizzate",
+      "denominator": "componenti previste nel protocollo individualizzato",
+      "timing": "mensile;trimestrale",
+      "type": "processo"
+    },
+    {
+      "id": "K11",
+      "name": "Abbandono del percorso",
+      "numerator": "partecipanti che interrompono prima dell'esito",
+      "denominator": "partecipanti avviati",
+      "timing": "3_mesi;6_mesi;12_mesi",
+      "type": "sicurezza_e_fattibilita"
+    },
+    {
+      "id": "K12",
+      "name": "Costo per esito",
+      "numerator": "costo diretto documentato del programma",
+      "denominator": "assunzioni con permanenza a 6 mesi",
+      "timing": "12_mesi",
+      "type": "economico",
+      "note": "se il denominatore è zero, riportare non calcolabile"
+    }
+  ],
+  "action_assessments": [
+    {
+      "action_id": "AZ05",
+      "evidence_ids": [
+        "EV01",
+        "EV04"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ07",
+      "evidence_ids": [
+        "EV01",
+        "EV02",
+        "EV04",
+        "EV05",
+        "EV06",
+        "EV08",
+        "EV09"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ10",
+      "evidence_ids": [
+        "EV01"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ02",
+      "evidence_ids": [
+        "EV02",
+        "EV06"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ06",
+      "evidence_ids": [
+        "EV02",
+        "EV04",
+        "EV06",
+        "EV09"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ08",
+      "evidence_ids": [
+        "EV02",
+        "EV03",
+        "EV06"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ09",
+      "evidence_ids": [
+        "EV02",
+        "EV03",
+        "EV07"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ14",
+      "evidence_ids": [
+        "EV02",
+        "EV05",
+        "EV06"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ04",
+      "evidence_ids": [
+        "EV04",
+        "EV05",
+        "EV07"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ15",
+      "evidence_ids": [
+        "EV04",
+        "EV07",
+        "EV09"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ03",
+      "evidence_ids": [
+        "EV05"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ11",
+      "evidence_ids": [
+        "EV05",
+        "EV06"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ12",
+      "evidence_ids": [
+        "EV05",
+        "EV06",
+        "EV08"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    },
+    {
+      "action_id": "AZ16",
+      "evidence_ids": [
+        "EV06"
+      ],
+      "status": "evidenza_indiretta_da_valutare",
+      "effectiveness_not_certified": true
+    }
+  ],
+  "company_case_verdict": "Per i 4 casi aziendali già censiti non sono disponibili in questo dataset valutazioni comparative indipendenti degli esiti. Non certificare efficacia."
+}
