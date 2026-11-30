@@ -67,3 +67,11 @@ La prima release indicizza **33 schede di articoli** per L. 68/1999 e D.Lgs. 216
 - [Critic: lettura degli stati con divieto di certificazione implicita](critic/vigenza_status.py)
 
 **Stato:** per 45 atti è presente una traccia istituzionale nell'audit (con stati diversi: vigente, originario, circolare, ecc.); 18 attendono ancora verifica individuale. Nessun articolo è stato attestato vigente senza analisi della specifica versione. Questo non equivale alla revisione integrale del corpus.
+
+## Azioni aziendali basate sulla normativa (30 novembre 2026)
+- [Catalogo delle azioni aziendali e 4 casi documentati](aziende/README.md)
+- [Banca dati delle 16 pratiche e collegamento a 12 riferimenti normativi](aziende/pratiche.json)
+- [Critic di coerenza tra obblighi e buone pratiche](aziende/critic_pratiche.py)
+- [Ricerca delle azioni operative](aziende/search.py)
+
+Esempio: `python3 -m aziende.search "accomodamenti"`; esito informativo e non certificazione giuridica. La fonte normativa, la prova della pratica aziendale e il suo impatto sono verifiche distinte. Aggiornamento di continuità in [MASTERFILE.md](MASTERFILE.md).
