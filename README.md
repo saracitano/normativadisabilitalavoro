@@ -82,3 +82,10 @@ Esempio: `python3 -m aziende.search "accomodamenti"`; esito informativo e non ce
 - [Critic della robustezza metodologica](aziende/critic_efficacia.py)
 
 Le revisioni e i dati aziendali non costituiscono automaticamente prova causale. Il modulo non attribuisce a nessuna delle quattro imprese un'efficacia indipendente non documentata. [Continuità del progetto](MASTERFILE.md).
+
+## Repertorio ampliato delle buone pratiche aziendali (30 novembre 2026)
+- [Relazione dettagliata con 24 pratiche e sette casi complessivi](aziende/RELAZIONE-BUONE-PRATICHE-2026.md)
+- [Dataset strutturato e fonti delle pratiche](aziende/buone_pratiche.json)
+- [Critic delle buone pratiche](aziende/critic_buone_pratiche.py)
+
+Tre nuovi casi (SAP, auticon Italia, Enel Italia) integrano i quattro già censiti. La verifica di esiti e la vigenza delle singole disposizioni sono ancora attività distinte da completare. [MASTERFILE](MASTERFILE.md).
