@@ -1,0 +1,211 @@
+{
+  "snapshot": "2026-11-30",
+  "status": "CONTATTI PREPARATI, NESSUNA EMAIL INVIATA",
+  "ethics": "Non chiedere dati identificativi o sanitari per posta ordinaria; informazioni aggregate e accordi di ricerca prima di ogni studio con persone",
+  "contacts": [
+    {
+      "id": "PROV-MB",
+      "organization": "Provincia di Monza e Brianza — Piano LIFT",
+      "cases": [
+        "NOKIA",
+        "STM",
+        "QVC"
+      ],
+      "priority": 1,
+      "channel": "email",
+      "contact": "info.piano-lift@provincia.mb.it",
+      "url": "https://www.provincia.mb.it/Temi/Lavoro/lavoratori-con-disabilita-l.68-99/risorse-per-i-datori-di-lavoro/Uffici-provinciali-del-Collocamento-Mirato/",
+      "source_type": "ente_territoriale",
+      "reason": "Chiedere dati aggregati, accordi Isole Formative e inoltro referenti Nokia/STMicroelectronics/QVC",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "SPECIALISTERNE",
+      "organization": "Specialisterne Italia",
+      "cases": [
+        "SPECIALISTERNE",
+        "SALESFORCE",
+        "ALSTOM",
+        "NOKIA"
+      ],
+      "priority": 1,
+      "channel": "email",
+      "contact": "contatto.it@specialisterne.com",
+      "url": "https://specialisterneitalia.com/",
+      "source_type": "organizzazione",
+      "reason": "Partner trasversale, metodologie academy, job coaching e dati di coorte non identificanti",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "AUTICON",
+      "organization": "auticon Italia",
+      "cases": [
+        "AUTICON"
+      ],
+      "priority": 1,
+      "channel": "form",
+      "contact": null,
+      "url": "https://auticon.com/it/contatti/",
+      "source_type": "azienda",
+      "reason": "Richiesta formale di relazione su job coaching e indicatori aggregati, senza uso di indirizzi non specifici",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "ALSTOM",
+      "organization": "Alstom Italia",
+      "cases": [
+        "ALSTOM"
+      ],
+      "priority": 2,
+      "channel": "corporate_page",
+      "contact": null,
+      "url": "https://www.alstom.com/it/alstom-italia",
+      "source_type": "azienda",
+      "reason": "Richiedere inoltro a referente D&I e report sulle quattro assunzioni 2024 e successive coorti",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "EY",
+      "organization": "EY Polonia",
+      "cases": [
+        "EY"
+      ],
+      "priority": 2,
+      "channel": "corporate_page",
+      "contact": null,
+      "url": "https://www.ey.com/en_pl/about-us/corporate-responsibility/neurodiversity-center-of-excellence-at-ey-poland",
+      "source_type": "azienda",
+      "reason": "Center of Excellence: campioni eleggibili, adattamenti, follow-up, esperienza dei buddy",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "MICROSOFT",
+      "organization": "Microsoft Neurodiversity Hiring Program",
+      "cases": [
+        "MICROSOFT"
+      ],
+      "priority": 2,
+      "channel": "program_page",
+      "contact": null,
+      "url": "https://careers.microsoft.com/v2/global/en/neurodiversity.html",
+      "source_type": "azienda",
+      "reason": "Chiedere contatto team programma, dati sulle selezioni e indicatori di permanenza",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "SAP",
+      "organization": "SAP Neuroinclusion",
+      "cases": [
+        "SAP"
+      ],
+      "priority": 2,
+      "channel": "program_page",
+      "contact": null,
+      "url": "https://jobs.sap.com/en/life-at-sap/inclusion/neuroinclusion/",
+      "source_type": "azienda",
+      "reason": "Chiedere contatto del team e dati longitudinali su selezione e mentoring",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "ENEL",
+      "organization": "Enel Italia DEIB",
+      "cases": [
+        "ENEL"
+      ],
+      "priority": 2,
+      "channel": "corporate_page",
+      "contact": null,
+      "url": "https://corporate.enel.it/carriere",
+      "source_type": "azienda",
+      "reason": "Chiedere referente Energie FormidAbili e rapporto con ETS, condivisione di esiti aggregati",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "NOKIA",
+      "organization": "Nokia Italia",
+      "cases": [
+        "NOKIA"
+      ],
+      "priority": 3,
+      "channel": "corporate_page",
+      "contact": null,
+      "url": "https://www.nokia.com/contact-us/",
+      "source_type": "azienda",
+      "reason": "Ricostruzione delle coorti Isola Formativa; primo raccordo via Provincia MB",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "STM",
+      "organization": "STMicroelectronics Italia",
+      "cases": [
+        "STM"
+      ],
+      "priority": 3,
+      "channel": "intermediary",
+      "contact": null,
+      "url": "https://www.provincia.mb.it/novita/archivio/Confermata-Isola-Formativa-per-tirocinanti-con-disabilita/",
+      "source_type": "ente_territoriale",
+      "reason": "Primo contatto tramite Provincia e cooperativa; chiedere risultati ciclofficina e transizione al lavoro",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    },
+    {
+      "id": "QVC",
+      "organization": "QVC Italia",
+      "cases": [
+        "QVC"
+      ],
+      "priority": 3,
+      "channel": "corporate_page",
+      "contact": null,
+      "url": "https://corporate.qvc.it/lavora-con-noi/",
+      "source_type": "azienda",
+      "reason": "Chiedere referente programma Isola Formativa e dati aggregati",
+      "outreach_status": "non_inviato",
+      "last_sent_at": null,
+      "reply_received": false,
+      "authorization": "non_ottenuta",
+      "private_data_received": false
+    }
+  ],
+  "total": 11
+}
