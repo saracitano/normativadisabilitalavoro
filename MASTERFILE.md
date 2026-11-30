@@ -255,3 +255,19 @@ Ricerca **mixed methods longitudinale** con fase zero metodologica e componenti 
 **Aggiornamento operativo:** rafforzare il Critic affinché distingua (i) pratica proposta, (ii) pratica dichiarata da azienda, (iii) pratica attestata da ente terzo, (iv) esito numerico dichiarato, (v) effetto validato. Il registro è un censimento mirato e non nazionale esaustivo. Integrare in futuro esempi ufficialmente validati dalla piattaforma ministeriale di buone prassi ai sensi del DD154/2023, senza confondere proposte candidate e buone prassi approvate.
 
 **Registro 2026-11-30:** aggiunti 11 casi/programmi con descrizioni puntuali e fonte verificabile, incluse quattro esperienze non precedentemente inserite nel repertorio essenziale (STMicroelectronics, QVC Italia, Microsoft, EY Polonia).
+
+## 15. Verifica empirica dei casi aziendali e preparazione della ricerca longitudinale (30 novembre 2026)
+
+**Avanzamento verificabile:** creata [matrice documentale di 11 casi](ricerca-valutativa/AUDIT-11-CASI-2026.json), [rapporto pubblico](ricerca-valutativa/RAPPORTO-VERIFICA-EMPIRICA-2026.md), [protocollo scientifico](ricerca-valutativa/PROTOCOLLO-NEURO-WORK.md), [strumenti di campo](ricerca-valutativa/STRUMENTI-CAMPO.md), [schema aggregato vuoto](ricerca-valutativa/SCHEMA-INDICATORI-AGGREGATI.json) e [Critic per casi](ricerca_valutativa/critic_casi.py) con [test](tests/test_critic_casi_aziendali.py).
+
+**Risultati reali disponibili:** 11 schede documentali pubbliche; **0 verifiche su documenti HR interni, 0 dataset di coorte acquisiti, 0 interviste svolte, 0 valutazioni causali indipendenti**. Non affermare che le interviste e il monitoraggio a 6/12/24 mesi siano stati eseguiti. La fase implementata è la preparazione metodologica e l'audit dei dati pubblici.
+
+**Livelli di prova definiti:** P0 descrizione pubblica, P1 implementazione verificata su documento datato, P2 outcome longitudinali con denominatori, P3 analisi comparativa appropriata, P4 replica indipendente. I programmi attualmente rimangono a P0; nessuna promozione automatica. Distinguere partnership e coorti condivise.
+
+**Metodo:** fase zero preparatoria, poi analisi quantitativa, qualitativa e organizzativa parallele e interdipendenti; misure 0/3/6/12/24 mesi; analisi delle perdite, degli esiti non favorevoli e della trasferibilità; nessuna attribuzione causale senza disegno idoneo.
+
+**Governance:** repository pubblico esclusivamente per strumenti, schemi e aggregati sicuri. Registri di dipendenti, diagnosi, risposte individuali e dati sanitari non possono essere pubblicati. Il consenso nel rapporto di lavoro non giustifica automaticamente trattamento di categorie particolari di dati; definire basi giuridiche, ruoli e autorizzazioni con DPO e controllo etico prima dell'avvio.
+
+**Attività aperte:** contattare imprese per autorizzazioni; ricevere report interni aggregati; costituire coorti; svolgere interviste volontarie indipendenti; eseguire verifiche longitudinali e analisi. Sono dipendenze esterne, non completate in chat.
+
+**Registro 2026-11-30:** verificata la documentazione pubblica per casi prioritari e pubblicato pacchetto completo per la fase empirica, senza inventare esiti.
