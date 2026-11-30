@@ -95,3 +95,13 @@ Tre nuovi casi (SAP, auticon Italia, Enel Italia) integrano i quattro già censi
 - [Repertorio delle 24 buone pratiche proposte](aziende/buone_pratiche.json)
 
 **Distinzione:** pratica dichiarata ≠ pratica indipendentemente verificata ≠ efficacia dimostrata; un caso in partnership può sovrapporsi a un altro. [Quadro di continuità](MASTERFILE.md).
+
+## Protocollo di verifica empirica dei casi aziendali (30 novembre 2026)
+- [Rapporto delle evidenze pubbliche e limiti per 11 programmi](ricerca-valutativa/RAPPORTO-VERIFICA-EMPIRICA-2026.md)
+- [Audit in JSON per 11 programmi](ricerca-valutativa/AUDIT-11-CASI-2026.json)
+- [Disegno mixed methods longitudinale e procedure di ricerca](ricerca-valutativa/PROTOCOLLO-NEURO-WORK.md)
+- [Tracce di intervista e checklist documentale](ricerca-valutativa/STRUMENTI-CAMPO.md)
+- [Schema per indicatori aggregati, ancora vuoto](ricerca-valutativa/SCHEMA-INDICATORI-AGGREGATI.json)
+- [Critic dei casi aziendali](ricerca_valutativa/critic_casi.py)
+
+Il protocollo è stato predisposto, **non** eseguito: nessuna intervista o dato HR interno è stato acquisito e non sono disponibili valutazioni causali complete. Le autorizzazioni e la raccolta avverranno solo con la collaborazione dei soggetti coinvolti e le garanzie etiche/privacy richieste. [MASTERFILE](MASTERFILE.md).
