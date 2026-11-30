@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-11-30",
+  "status": "SCHEMA VUOTO SENZA RISULTATI RACCOLTI",
+  "unit": "programma-sede-coorte-anno",
+  "required_for_any_reporting": [
+    "program_id",
+    "cohort_year",
+    "eligible_n",
+    "hired_n",
+    "hired_followup_eligible_n",
+    "employed_12m_n",
+    "lost_to_followup_n",
+    "source_reference",
+    "review_status"
+  ],
+  "data_dictionary": {
+    "program_id": "ID programma non identificante persone",
+    "cohort_year": "Anno di inizio partecipazione della coorte (YYYY)",
+    "eligible_n": "Numero di persone eleggibili effettivamente avviate al percorso",
+    "hired_n": "Tra gli eleggibili, numero di persone con lavoro retribuito entro la finestra definita",
+    "hired_followup_eligible_n": "Assunti con finestra 12 mesi completabile rispetto alla data di estrazione, esclusi solo censurati in modo documentato",
+    "employed_12m_n": "Numero che soddisfa la definizione predefinita di occupazione a 12 mesi",
+    "lost_to_followup_n": "Assunti con follow-up dovuto ma stato lavorativo non conosciuto",
+    "source_reference": "Riferimento al report amministrativo custodito in ambiente protetto",
+    "review_status": "non_verificato oppure verificato_da_revisore; la seconda richiede reviewer",
+    "reviewer": "Codice identificativo professionale del revisore, non dato sanitario",
+    "privacy_status": "attestazione di controllo riservatezza prima di ogni pubblicazione",
+    "analysis_notes": "criteri, censura, coorti sovrapposte, limiti e confondenti"
+  },
+  "records": [],
+  "warning": "Non inserire nominativi, identificativi dipendente, diagnosi o dati pseudonimizzati individuali. Solo aggregati idonei alla diffusione previa valutazione sulla reidentificabilità."
+}
