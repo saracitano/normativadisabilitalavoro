@@ -250,3 +250,37 @@ Il catalogo è un **indice di lavoro con fonti identificabili**, non un certific
 | 2026-11-23 | **Limite documentale** | GU SG 21/11 e verifiche consolidate UE/nazionali | Controlli non completati; **nessuna certificazione di vigenza articolo per articolo** |
 
 **Stato del database:** questa integrazione aggiorna **soltanto il catalogo permanente**, non `app/seed.json`, né l'audit storico dell'8 novembre. Nessuna fonte nuova è stata promossa automaticamente a disposizione vigente applicabile.
+
+
+## 17. Ricognizione del 30 novembre 2026
+
+**Finestra:** 24–30 novembre 2026 (fino alla consultazione mattutina), con recupero di fonti anteriori non registrate. Ricerca mirata sui quattro portali istituzionali; nessuna scansione integrale dei fascicoli GU o delle versioni consolidate.
+
+### Recupero documentale — Interpello Ministero del Lavoro n. 4 del 16 novembre 2026
+
+- **Identificativo:** interpello 4/2026 ex art. 9 D.Lgs. 124/2004, relativo all'art. 3, commi 3 e 4, L. 68/1999. Data anteriore alla finestra; data di prima pubblicazione online non accertata.
+- **Fonti:** [scheda ministeriale](https://www.lavoro.gov.it/documenti-e-norme/interpelli/pagine/interpello-4-del-16112026); [documento integrale, pp. 1–2](https://www.lavoro.gov.it/documenti-e-norme/interpelli/interpello-4-del-16112026).
+- **Contenuto:** il Ministero esclude l'estensione analogica delle deroghe alle quote obbligatorie alle strutture sanitarie e sociosanitarie in quanto tali. Per il comma 3 rilevano le condizioni previste dalla legge, incluso il carattere non lucrativo delle organizzazioni assistenziali interessate; per il comma 4 non è sufficiente l'affinità con le attività emergenziali. Il documento richiama inoltre le leggi 403/1971 e 29/1994 sul collocamento di specifiche figure professionali non vedenti.
+- **Stato:** documento interpretativo ufficiale integralmente consultato; non è una nuova legge e non modifica il testo dell'art. 3. Non verificata esaustivamente l'eventuale presenza di orientamenti successivi o l'applicabilità al singolo datore. Pertinenza diretta.
+
+### Segnalazione UE da approfondire
+
+Tribunale UE, sentenza 18 novembre 2026, causa T-141/24, ECLI:EU:T:2026:776, CELEX 62024TJ0141: [EUR-Lex](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:62024TJ0141). Metadati rintracciati nell'indice EUR-Lex: valutazione del personale BEI, discriminazione per disabilità e accomodamenti ragionevoli. Testo integrale non accessibile durante la consultazione; dispositivo e portata non confermati. Fonte anteriore alla finestra, da non usare per dedurre nuovi diritti.
+
+### Controlli e limiti
+
+- Gazzetta Ufficiale: ricerca indicizzata mirata, senza nuovi atti pertinenti confermati nel periodo; fascicoli non esaminati integralmente.
+- Normattiva: [D.Lgs. 62/2024, versione al 08/08/2026](https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED/20260808), ultimo aggiornamento indicato 07/08/2026; non verificata la versione al 30/11.
+- Ministero del Lavoro: [pagina normativa disabilità](https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/Pagine/Normativa), riparto Fondo 5/06/2026 già noto; recuperato interpello 4/2026.
+- EUR-Lex: ricerca mirata, nessun nuovo atto della finestra confermato; accesso al testo della causa T-141/24 non riuscito.
+- Scadenza già registrata: termine sperimentale SIISL del 30/11/2026 secondo DM 134/2026; non verificati in questa sessione eventuali rinvii o istruzioni successive.
+
+### Registro delle modifiche
+
+| Data | Tipo | Oggetto | Esito |
+|---|---|---|---|
+| 2026-11-30 | Recupero fonte anteriore | Interpello 4/2026 | Identificativo e testo ufficiale verificati; interpretazione amministrativa |
+| 2026-11-30 | Segnalazione da verificare | T-141/24 | Metadati confermati; testo e dispositivo non verificati |
+| 2026-11-30 | Monitoraggio 24–30/11 | Quattro portali | Nessuna nuova fonte della finestra confermata; ricerca non esaustiva |
+
+Database e audit storico invariati; nessuna certificazione di vigenza articolo per articolo.
