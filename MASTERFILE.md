@@ -243,3 +243,15 @@ Ricerca **mixed methods longitudinale** con fase zero metodologica e componenti 
 **Stato:** file pubblicati, collegamenti interni del repertorio verificati, esecuzione dei test in GitHub Actions non confermata. Prossimo sviluppo: valutazione normativa per articolo/comma, esiti longitudinali e validazione delle pratiche in imprese italiane.
 
 **Registro 2026-11-30:** aggiunti 24 protocolli operativi e tre ulteriori esperienze aziendali documentali.
+
+## 14. Censimento delle pratiche effettivamente documentate nelle aziende (30 novembre 2026)
+
+**Distinzione di metodo:** il repertorio di 24 buone pratiche in [aziende/buone_pratiche.json](aziende/buone_pratiche.json) è una raccolta di **proposte organizzative** e non l'elenco di tutte le azioni effettivamente adottate. Il nuovo [registro delle pratiche aziendali documentate](aziende/PRATICHE-EFFETTIVAMENTE-DOCUMENTATE-2026.json) ricostruisce **11 programmi/casi con fonti puntuali** e liste delle azioni realmente riportate dai soggetti o dagli enti pubblici.
+
+**Casi e ambiti:** Alstom (mappatura ruoli, academy, quattro assunzioni 2024), Nokia (isola formativa con Provincia MB e Specialisterne), STMicroelectronics (isola formativa, ciclofficina, Lo Sciame), QVC Italia (isola formativa con enti accreditati), SAP (Autism at Work), Microsoft (reclutamento prolungato, accomodamenti, supporti), EY Polonia (asperIT, tutor colloqui, valutazione IT, manager training, buddy, otto assunzioni dichiarate), auticon Italia (job coaching), Enel (Energie FormidAbili e partner Terzo settore), Specialisterne Italia (academies e preparazione partner), Salesforce Academy (academy professionale, co-progettata con Specialisterne). Il caso Salesforce è collegato a Specialisterne e **non va contato come impresa/programma del tutto indipendente**.
+
+**Qualità delle prove:** documentazione ufficiale di aziende e Provincia di Monza Brianza, più rapporto di settore UNIFE. Essa prova la descrizione pubblica dei programmi; non certifica risultati occupazionali causalmente attribuibili, tassi di permanenza, né tutti gli interventi in ogni sede. Evitare di trasformare piani e assunzioni programmate in assunzioni realizzate. Classificare la fonte (pubblica, aziendale, partner, settore) e annotare sempre l'esito e i suoi limiti.
+
+**Aggiornamento operativo:** rafforzare il Critic affinché distingua (i) pratica proposta, (ii) pratica dichiarata da azienda, (iii) pratica attestata da ente terzo, (iv) esito numerico dichiarato, (v) effetto validato. Il registro è un censimento mirato e non nazionale esaustivo. Integrare in futuro esempi ufficialmente validati dalla piattaforma ministeriale di buone prassi ai sensi del DD154/2023, senza confondere proposte candidate e buone prassi approvate.
+
+**Registro 2026-11-30:** aggiunti 11 casi/programmi con descrizioni puntuali e fonte verificabile, incluse quattro esperienze non precedentemente inserite nel repertorio essenziale (STMicroelectronics, QVC Italia, Microsoft, EY Polonia).
