@@ -200,3 +200,32 @@ Ogni pratica reca una classe: **obbligo giuridico**, **obbligo condizionato**, *
 
 ### Registro integrazioni
 - **2026-11-30:** integrato il modulo aziende con 16 azioni, 12 riferimenti normativi, 4 casi, Critic e ricerca; stato: codice pubblicato, test non ancora certificati come eseguiti.
+
+## 12. Valutazione dell'efficacia empirica delle pratiche aziendali (30 novembre 2026)
+
+**Nuovo livello metodologico:** [Matrice delle evidenze](aziende/evidenze.json), [rapporto e disegno di ricerca](aziende/VALUTAZIONE-EFFICACIA.md), [Critic metodologico](aziende/critic_efficacia.py), [test](tests/test_critic_efficacia.py).
+
+### Copertura
+- **9 contributi scientifici** di sintesi, compresa una meta-analisi IPS, review su accomodamenti/autismo, adattamenti sensoriali, formazione, tecnologie assistive, HRM configurativo e progressione.
+- **12 indicatori proposti** di assunzione, permanenza, durata dell'impiego, benessere, accomodamenti, progressione, fedeltà e costi.
+- Collegamenti tra **azioni aziendali** e studi, con stato `evidenza_indiretta_da_valutare`; nessuna azione è automaticamente certificata efficace.
+- **4 casi aziendali** precedenti: esistenza e progettualità documentate, **nessuna stima comparativa indipendente di impatto** registrata.
+
+### Distinzione epistemologica essenziale
+1. Norma che obbliga a una misura ≠ prova scientifica della sua efficacia media.
+2. Azienda che dichiara di applicare una buona pratica ≠ esito verificato.
+3. Associazione positiva in osservazionale ≠ causalità.
+4. Metanalisi IPS su specifiche popolazioni ≠ prova generalizzabile automaticamente a tutti i profili neurodivergenti.
+5. Il dato «73,4% di unità con esiti multipli» nella revisione HRM 2026 è **mappatura di categorie** e **non tasso di successo degli interventi**.
+6. La robustezza di un intervento richiede esiti pertinenti (assunzione stabile, permanenza, qualità e progressione), confronto adeguato e dati longitudinali.
+
+### Disegno proposto
+Ricerca **mixed methods longitudinale** con fase zero metodologica e componenti quantitativa/qualitativa parallele e interdipendenti, misurazioni baseline, 3/6/12 mesi e, ove possibile, 24 mesi. L'analisi include process evaluation, barriere/facilitatori, indicatori aggregati e privacy/GDPR. È una **proposta**, non uno studio avviato.
+
+### Prossimi passi
+- Verificare in dettaglio gli studi primari delle review e rischio di bias, evitando conteggi doppi.
+- Qualificare gli esiti reali delle imprese con fonti primarie e campioni/denominatori, confronti e follow-up.
+- Eseguire i test GitHub Actions e registrarne gli esiti; integrare nell'app un filtro per livello di evidenza.
+- Programmare una revisione scientifica periodica della matrice, distinta dalla sorveglianza normativa.
+
+**Registro integrazione:** 2026-11-30 — avviata mappa sistematica e prudente delle evidenze empiriche, Critic metodologico, indicatori e proposta valutativa. I file sono pubblicati nel repository; il corpus di studi non è esaustivo e nessun impatto aziendale è certificato.
