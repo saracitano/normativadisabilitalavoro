@@ -1,0 +1,529 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-11-30",
+  "purpose": "Catalogo di azioni aziendali per lavoro inclusivo collegato alle fonti normative, senza inferire obblighi universali o efficacia dimostrata",
+  "norms": [
+    {
+      "id": "L68-1999",
+      "article": "1,2,3,7,8,11,13,14",
+      "relation": "collocamento mirato; destinatari, strumenti, assunzione, convenzioni e incentivi",
+      "url": "https://www.normattiva.it/eli/id/1999/03/23/099G0123/CONSOLIDATED",
+      "status": "verifica_versione_articolo"
+    },
+    {
+      "id": "DLGS216-2003",
+      "article": "2,3 e 3 comma 3-bis",
+      "relation": "divieto discriminazione e accomodamento ragionevole",
+      "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=003G0240&atto.dataPubblicazioneGazzetta=2003-08-13",
+      "status": "verifica_versione_articolo"
+    },
+    {
+      "id": "DIR2000-78",
+      "article": "5",
+      "relation": "accomodamento ragionevole nell'occupazione",
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32000L0078",
+      "status": "verifica_versione_articolo"
+    },
+    {
+      "id": "DM43-2022",
+      "article": null,
+      "relation": "linee guida collocamento mirato, lavoro di rete, responsabile inserimento, accomodamenti",
+      "url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-ministeriale-n.-43-dell11-marzo-2022",
+      "status": "atto_ufficiale_rintracciato"
+    },
+    {
+      "id": "DD154-2023",
+      "article": null,
+      "relation": "raccolta e valutazione delle buone prassi",
+      "url": "https://www.lavoro.gov.it/documenti-e-norme/normative/pagine/decreto-direttoriale-n.-154-dell11-settembre-2023",
+      "status": "atto_ufficiale_rintracciato"
+    },
+    {
+      "id": "L104-1992",
+      "article": "33",
+      "relation": "permessi per aventi diritto; gestione rapporti lavoro",
+      "url": "https://www.normattiva.it/eli/id/1992/02/17/092G0108/CONSOLIDATED",
+      "status": "verifica_versione_articolo"
+    },
+    {
+      "id": "DLGS81-2008",
+      "article": "28,41",
+      "relation": "valutazione rischi, sorveglianza sanitaria ove prevista",
+      "url": "https://www.normattiva.it/eli/id/2008/04/30/008G0104/CONSOLIDATED",
+      "status": "verifica_versione_articolo"
+    },
+    {
+      "id": "L190-2014",
+      "article": "1 comma 166",
+      "relation": "reinserimento lavorativo INAIL",
+      "url": "https://www.normattiva.it/",
+      "status": "link_puntuale_da_completare"
+    },
+    {
+      "id": "DL80-2021",
+      "article": "3 comma 4-bis",
+      "relation": "misure DSA nei concorsi pubblici",
+      "url": "https://www.normattiva.it/",
+      "status": "link_puntuale_da_completare"
+    },
+    {
+      "id": "DL4-2022",
+      "article": "7 commi 2-bis e seguenti",
+      "relation": "DSA selezione e inserimento nel lavoro privato",
+      "url": "https://www.normattiva.it/",
+      "status": "link_puntuale_da_completare"
+    },
+    {
+      "id": "DLGS196-2003",
+      "article": null,
+      "relation": "protezione dati personali dei lavoratori",
+      "url": "https://www.normattiva.it/",
+      "status": "verifica_versione_articolo"
+    },
+    {
+      "id": "REG2016-679",
+      "article": "5,6,9,13,32",
+      "relation": "minimizzazione, base giuridica, categorie particolari e sicurezza",
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32016R0679",
+      "status": "verifica_versione_articolo"
+    }
+  ],
+  "actions": [
+    {
+      "id": "AZ01",
+      "name": "Mappatura degli obblighi e delle posizioni",
+      "stage": "compliance",
+      "legal_class": "obbligo_condizionato",
+      "norm_ids": [
+        "L68-1999"
+      ],
+      "actors": [
+        "HR",
+        "consulente del lavoro"
+      ],
+      "implementation": "Dimensione aziendale, quota, scoperture, mansionario, scadenze e ufficio competente",
+      "suggested_indicators": [
+        "prospetto trasmesso",
+        "numero posizioni analizzate"
+      ],
+      "scope": "azienda_privata",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ02",
+      "name": "Analisi della mansione e barriere",
+      "stage": "selezione",
+      "legal_class": "attuazione_possibile_di_obbligo",
+      "norm_ids": [
+        "L68-1999",
+        "DLGS216-2003",
+        "DM43-2022"
+      ],
+      "actors": [
+        "HR",
+        "responsabile inserimento",
+        "persona interessata"
+      ],
+      "implementation": "Job analysis, requisiti essenziali, barriere, facilitatori e possibili accomodamenti",
+      "suggested_indicators": [
+        "scheda mansione",
+        "barriere rimosse",
+        "feedback lavoratore"
+      ],
+      "scope": "tutti_con_requisiti_specifici",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ03",
+      "name": "Annunci e candidature accessibili",
+      "stage": "selezione",
+      "legal_class": "attuazione_possibile_di_obbligo",
+      "norm_ids": [
+        "DLGS216-2003",
+        "DIR2000-78"
+      ],
+      "actors": [
+        "HR",
+        "selezionatore"
+      ],
+      "implementation": "Annuncio chiaro, form accessibile, canale alternativo e possibilità di chiedere accomodamenti",
+      "suggested_indicators": [
+        "accessibilita form",
+        "richieste accolte",
+        "abbandoni candidatura"
+      ],
+      "scope": "tutti",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ04",
+      "name": "Selezione adattata e prove equivalenti",
+      "stage": "selezione",
+      "legal_class": "attuazione_possibile_di_obbligo",
+      "norm_ids": [
+        "DLGS216-2003",
+        "DIR2000-78",
+        "DL4-2022",
+        "DL80-2021"
+      ],
+      "actors": [
+        "HR",
+        "commissione",
+        "persona interessata"
+      ],
+      "implementation": "Anticipo istruzioni, riduzione stimoli, pause, formato alternativo o tempi previsti quando pertinenti",
+      "suggested_indicators": [
+        "accomodamenti richiesti/valutati",
+        "esito candidato",
+        "tempi risposta"
+      ],
+      "scope": "pubblico_o_privato_secondo_norma",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ05",
+      "name": "Raccordo con servizi per collocamento mirato",
+      "stage": "inserimento",
+      "legal_class": "procedura_normata",
+      "norm_ids": [
+        "L68-1999",
+        "DM43-2022"
+      ],
+      "actors": [
+        "HR",
+        "CPI",
+        "servizi territoriali"
+      ],
+      "implementation": "Convenzioni, selezione per compatibilità e supporto servizi al collocamento mirato",
+      "suggested_indicators": [
+        "convenzioni",
+        "inserimenti",
+        "continuita"
+      ],
+      "scope": "destinatari_L68",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ06",
+      "name": "Piano individuale di onboarding",
+      "stage": "inserimento",
+      "legal_class": "buona_prassi_volontaria",
+      "norm_ids": [
+        "DM43-2022",
+        "DLGS216-2003"
+      ],
+      "actors": [
+        "tutor",
+        "HR",
+        "persona interessata"
+      ],
+      "implementation": "Agenda prevedibile, mansioni esplicite, referente, tempi di ambientamento e verifica dei bisogni",
+      "suggested_indicators": [
+        "piano firmato",
+        "feedback a 30/60/90 giorni"
+      ],
+      "scope": "individualizzato",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ07",
+      "name": "Job coach e mediazione nei team",
+      "stage": "inserimento",
+      "legal_class": "buona_prassi_volontaria",
+      "norm_ids": [
+        "DM43-2022",
+        "L68-1999"
+      ],
+      "actors": [
+        "job coach",
+        "HR",
+        "team"
+      ],
+      "implementation": "Coaching sul posto, supporto reciproco, formazione del team e follow-up concordato",
+      "suggested_indicators": [
+        "partecipazione",
+        "stabilita occupazionale",
+        "autonomia percepita"
+      ],
+      "scope": "individualizzato",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ08",
+      "name": "Accomodamento organizzativo e sensoriale",
+      "stage": "permanenza",
+      "legal_class": "attuazione_possibile_di_obbligo",
+      "norm_ids": [
+        "DLGS216-2003",
+        "DIR2000-78",
+        "DM43-2022"
+      ],
+      "actors": [
+        "datore lavoro",
+        "persona",
+        "medico competente se pertinente"
+      ],
+      "implementation": "Postazione, comunicazioni scritte, quiet room, orari flessibili o riprogettazione compiti se appropriati e ragionevoli",
+      "suggested_indicators": [
+        "accordo documentato",
+        "esito follow-up",
+        "barriere ridotte"
+      ],
+      "scope": "individualizzato",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ09",
+      "name": "Accessibilità degli strumenti e delle istruzioni",
+      "stage": "permanenza",
+      "legal_class": "attuazione_possibile_di_obbligo",
+      "norm_ids": [
+        "DLGS216-2003",
+        "REG2016-679"
+      ],
+      "actors": [
+        "IT",
+        "HR",
+        "persona"
+      ],
+      "implementation": "Tecnologie assistive, formati alternativi, check-list e manuali comprensibili",
+      "suggested_indicators": [
+        "test accessibilita",
+        "criticita risolte"
+      ],
+      "scope": "individualizzato",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ10",
+      "name": "Reinserimento dopo disabilità da lavoro",
+      "stage": "reinserimento",
+      "legal_class": "procedura_normata_condizionata",
+      "norm_ids": [
+        "L190-2014",
+        "DLGS81-2008"
+      ],
+      "actors": [
+        "datore",
+        "INAIL",
+        "persona",
+        "professionisti"
+      ],
+      "implementation": "Progetto personalizzato per adattamenti ambientali, formazione o ricollocazione, entro i requisiti INAIL",
+      "suggested_indicators": [
+        "progetto INAIL",
+        "misure attuate",
+        "continuita"
+      ],
+      "scope": "disabilita_da_lavoro",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ11",
+      "name": "Formazione manager e colleghi",
+      "stage": "cultura",
+      "legal_class": "buona_prassi_volontaria",
+      "norm_ids": [
+        "DM43-2022",
+        "DD154-2023"
+      ],
+      "actors": [
+        "HR",
+        "D&I",
+        "formatori"
+      ],
+      "implementation": "Formazione anti-stigma, linguaggio chiaro, feedback e gestione rispettosa delle differenze",
+      "suggested_indicators": [
+        "partecipanti",
+        "questionario feedback",
+        "applicazione misure"
+      ],
+      "scope": "tutti",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ12",
+      "name": "Valutazione equa, sviluppo e carriera",
+      "stage": "carriera",
+      "legal_class": "attuazione_possibile_di_obbligo",
+      "norm_ids": [
+        "DLGS216-2003",
+        "DIR2000-78"
+      ],
+      "actors": [
+        "manager",
+        "HR",
+        "persona"
+      ],
+      "implementation": "Obiettivi espliciti, feedback accessibile, pari accesso a formazione e progressione",
+      "suggested_indicators": [
+        "promozioni",
+        "formazione",
+        "equita percepita"
+      ],
+      "scope": "individualizzato",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ13",
+      "name": "Riservatezza delle informazioni sulla salute",
+      "stage": "governance",
+      "legal_class": "obbligo_giuridico",
+      "norm_ids": [
+        "REG2016-679",
+        "DLGS196-2003"
+      ],
+      "actors": [
+        "titolare trattamento",
+        "DPO",
+        "HR"
+      ],
+      "implementation": "Minimizzare dati sanitari, limitare accessi e definire base giuridica per il trattamento",
+      "suggested_indicators": [
+        "audit privacy",
+        "accessi autorizzati",
+        "retention"
+      ],
+      "scope": "tutti",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ14",
+      "name": "Monitoraggio degli accomodamenti con partecipazione",
+      "stage": "governance",
+      "legal_class": "buona_prassi_volontaria",
+      "norm_ids": [
+        "DLGS216-2003",
+        "DM43-2022"
+      ],
+      "actors": [
+        "HR",
+        "persona",
+        "responsabile inserimento"
+      ],
+      "implementation": "Riesame periodico consensuale su efficacia, barriere e modifiche organizzative",
+      "suggested_indicators": [
+        "soddisfazione",
+        "barriere residue",
+        "ritenzione"
+      ],
+      "scope": "individualizzato",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ15",
+      "name": "Academy tecnica e socio-lavorativa",
+      "stage": "formazione",
+      "legal_class": "buona_prassi_volontaria",
+      "norm_ids": [
+        "L68-1999",
+        "DM43-2022"
+      ],
+      "actors": [
+        "azienda",
+        "ente formatore",
+        "job coach"
+      ],
+      "implementation": "Formazione tecnica, competenze socio-lavorative, preparazione team e inserimento assistito",
+      "suggested_indicators": [
+        "accessi",
+        "completamenti",
+        "assunzioni verificate"
+      ],
+      "scope": "progetto_specifico",
+      "review_state": "classificazione_editoriale_da_validare"
+    },
+    {
+      "id": "AZ16",
+      "name": "Responsabile o referente per l'inserimento",
+      "stage": "governance",
+      "legal_class": "buona_prassi_o_disciplina_specifica",
+      "norm_ids": [
+        "DM43-2022",
+        "L68-1999"
+      ],
+      "actors": [
+        "HR",
+        "direzione"
+      ],
+      "implementation": "Referente per rapporti con servizi e lavoratore, coordina accomodamenti e monitoraggio",
+      "suggested_indicators": [
+        "ruolo formalizzato",
+        "tempi risposta"
+      ],
+      "scope": "contesto_specifico",
+      "review_state": "classificazione_editoriale_da_validare"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CASO-ALSTOM-2026",
+      "name": "Alstom – Neurodiversity at Work",
+      "organization": "Alstom Italia",
+      "publication": "Rapporto UNIFE 2026",
+      "url": "https://www.unife.org/wp-content/uploads/2026/10/UNIFE-Diversity-Inclusion-in-the-Industry-Report.pdf",
+      "actions": [
+        "AZ02",
+        "AZ07",
+        "AZ15",
+        "AZ11"
+      ],
+      "facts": "Avvio in Italia nel 2023; 15 ruoli individuati; quattro assunzioni a giugno 2024; ulteriori 11 inserimenti descritti come programmati, non come realizzati.",
+      "evidence_type": "rapporto_settoriale",
+      "impact_verified": false
+    },
+    {
+      "id": "CASO-NOKIA-2024",
+      "name": "Nokia – Isola Formativa",
+      "organization": "Nokia Solutions and Networks Italia",
+      "publication": "Provincia Monza e Brianza",
+      "url": "https://www.provincia.mb.it/novita/archivio/Nokia-abbraccia-il-progetto-Isola-Formativa/",
+      "actions": [
+        "AZ07",
+        "AZ11",
+        "AZ15"
+      ],
+      "facts": "Progetto di tirocinio e formazione con specialisti per persone con autismo; formazione del personale; 5 partecipanti indicati come coinvolti nel percorso, non assunzioni certificate.",
+      "evidence_type": "ente_pubblico_territoriale",
+      "impact_verified": false
+    },
+    {
+      "id": "CASO-SALESFORCE-2021",
+      "name": "Salesforce Academy e Specialisterne",
+      "organization": "Salesforce; Specialisterne Italia",
+      "publication": "Specialisterne e Salesforce",
+      "url": "https://specialisterneitalia.com/academies/",
+      "actions": [
+        "AZ07",
+        "AZ11",
+        "AZ15"
+      ],
+      "facts": "Academy tecnica e socio-lavorativa per candidati neurodivergenti, sensibilizzazione azienda partner; non inferire esito occupazionale individuale da descrizione generale.",
+      "evidence_type": "organizzatore_programma",
+      "impact_verified": false
+    },
+    {
+      "id": "CASO-SPECIALISTERNE",
+      "name": "Modello di inclusione Specialisterne",
+      "organization": "Specialisterne Italia",
+      "publication": "Documentazione ufficiale organizzazione",
+      "url": "https://specialisterneitalia.com/progetti-di-inclusione-della-neurodiversita/",
+      "actions": [
+        "AZ02",
+        "AZ06",
+        "AZ07",
+        "AZ11",
+        "AZ15"
+      ],
+      "facts": "Prevede analisi delle mansioni, ricerca e selezione, formazione, coinvolgimento del team, supporto all'inserimento.",
+      "evidence_type": "autodescrizione_organizzatore",
+      "impact_verified": false
+    }
+  ],
+  "review_rules": {
+    "normative_source_is_not_automatic_obligation": true,
+    "company_self_report_not_independent_impact": true,
+    "article_vigency_requires_separate_audit": true,
+    "do_not_collect_personal_health_data": true
+  }
+}
