@@ -284,3 +284,35 @@ Tribunale UE, sentenza 18 novembre 2026, causa T-141/24, ECLI:EU:T:2026:776, CEL
 | 2026-11-30 | Monitoraggio 24–30/11 | Quattro portali | Nessuna nuova fonte della finestra confermata; ricerca non esaustiva |
 
 Database e audit storico invariati; nessuna certificazione di vigenza articolo per articolo.
+
+
+## 18. Ricognizione del 7 dicembre 2026
+
+**Finestra:** dopo il controllo del 30 novembre, fino alla mattina del 7 dicembre. Ricerca indicizzata mirata, non esaustiva.
+
+### Decorrenze confermate di atti già censiti
+
+- **D.Lgs. 2 novembre 2026 n. 208**, codice GU 26G00224, GU n. 266 del 14/11/2026: Normattiva indica entrata in vigore e testo in vigore dal **2 dicembre 2026**. [Normattiva](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00224&atto.dataPubblicazioneGazzetta=2026-11-14&tipoDettaglio=originario). Attuazione della direttiva sul lavoro mediante piattaforme digitali; aggiornamento dello stato temporale, non nuova pubblicazione. Il riferimento nazionale all'art. 6 già registrato non è stato riesaminato integralmente in questa sessione.
+- **Direttiva (UE) 2024/2831**, CELEX 32024L2831, GU UE 11/11/2024: [EUR-Lex](https://eur-lex.europa.eu/legal-content/it/ALL/?uri=CELEX%3A32024L2831) indica vigenza dal 1/12/2024 e termine di recepimento 2/12/2026. Art. 7, par. 1, lett. e), vieta alle piattaforme digitali di trattare dati mediante sistemi automatizzati per inferire, tra l'altro, disabilità e salute; par. 2 estende la tutela dall'inizio della selezione. Non generalizzare questa disposizione settoriale a tutti i datori.
+- **DM 134/2026, SIISL:** [comunicato ministeriale del 1/12/2026](https://www.lavoro.gov.it/stampa-e-media/comunicati/pagine/connessi-al-lavoro-grazie-allinfrastruttura-digitale-di-siisl) conferma l'avvio delle nuove regole e menziona espressamente bonus giovani, donne e ZES. Non confermata l'estensione agli incentivi specifici ex art. 13 L. 68/1999; istruzioni INPS non verificate. Fonte attuativa informativa, non nuova norma.
+- **L. 68/1999:** [Normattiva, art. 2](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.codiceRedazionale=099G0123&atto.dataPubblicazioneGazzetta=1999-03-23) mostra vigenza al 6/12/2026 e ultimo aggiornamento all'atto pubblicato il 27/06/2026. Riscontro puntuale, non audit dell'intero articolato.
+
+### Segnalazioni e limiti
+
+- Ministero del Lavoro, [pagina disabilità](https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/Pagine/default): notizia 1/12/2026 sull'avviso D.I.Mo.R.E., circa 280 milioni per soluzioni abitative accessibili. Pertinenza indiretta; non acquisito il bando integrale, non accertate misure occupazionali specifiche, non inserito come norma lavoristica.
+- GU: reperiti riferimenti ai fascicoli 280, 282, 283, 284; non esaminati integralmente, né completato controllo dei fascicoli 279 e 281 e supplementi. [Archivio GU](https://www.gazzettaufficiale.it/).
+- EUR-Lex: nessun nuovo atto della finestra confermato dalla ricerca mirata; causa T-141/24 ancora senza verifica del dispositivo. Nessuna attestazione di assenza di modifiche.
+- Nessuna verifica integrale della vigenza del corpus, né del decreto attuativo sui criteri di accertamento della disabilità previsto dall'art. 12 D.Lgs. 62/2024.
+
+### Registro delle modifiche
+
+| Data | Tipo | Oggetto | Esito |
+|---|---|---|---|
+| 2026-12-07 | Decorrenza | D.Lgs. 208/2026 | Entrata in vigore 02/12 confermata su Normattiva |
+| 2026-12-07 | Collegamento UE | Direttiva 2024/2831 | Stato, termine recepimento e art. 7 riscontrati |
+| 2026-12-07 | Fonte informativa nuova | Comunicato SIISL 01/12 | Avvio confermato; incentivi disabilità non confermati |
+| 2026-12-07 | Riscontro puntuale | L. 68/1999 | Metadati Normattiva al 06/12; audit integrale non svolto |
+| 2026-12-07 | Segnalazione indiretta | D.I.Mo.R.E. | Notizia ufficiale; bando e pertinenza lavoristica non verificati |
+| 2026-12-07 | Limiti | GU, EUR-Lex, riforma disabilità | Controllo non esaustivo; nessun nuovo atto direttamente pertinente confermato |
+
+Database applicativo e audit storico invariati. Nessun dato personale o riservato aggiunto.
