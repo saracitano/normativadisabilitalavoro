@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:52:49.544642+00:00",
+  "generated_at": "2026-12-14T09:43:24.669898+00:00",
   "acts_in_catalogue": 63,
   "urls_checked": 15,
   "generic_urls_skipped": 48,
@@ -26,7 +26,7 @@
     },
     {
       "id": "L104-1992",
-      "result": "no_page_change_detected",
+      "result": "possible_change_review_required",
       "note": "Impronta pagina: NON certifica vigenza o contenuto dell'atto."
     },
     {
@@ -236,7 +236,7 @@
     },
     {
       "id": "DM43-2022",
-      "result": "possible_change_review_required",
+      "result": "no_page_change_detected",
       "note": "Impronta pagina: NON certifica vigenza o contenuto dell'atto."
     },
     {
