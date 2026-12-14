@@ -1,5 +1,5 @@
 # MASTERFILE — Neurodivergenza Diversità al lavoro
-> **Documento canonico di continuità del progetto** · Versione 1.6 · Revisione: **7 dicembre 2026** · Repository: [saracitano/normativadisabilitalavoro](https://github.com/saracitano/normativadisabilitalavoro) · Branch: `main`.
+> **Documento canonico di continuità del progetto** · Versione 1.7 · Revisione: **14 dicembre 2026** · Repository: [saracitano/normativadisabilitalavoro](https://github.com/saracitano/normativadisabilitalavoro) · Branch: `main`.
 >
 > **All'avvio di una nuova chat:** fornire questo URL e chiedere di leggere integralmente `MASTERFILE.md`, `README.md`, l'audit JSON e i file pertinenti prima di apportare modifiche. Il contenuto del masterfile è una *istantanea versionata*; non sostituisce la verifica degli ultimi commit.
 
@@ -37,12 +37,12 @@ Il progetto si fonda su una convergenza di:
 
 Le domande sopra sono **linee progettuali** e non risultati empirici dimostrati. Non trasferire qui dati individuali o indagini non autorizzate alla diffusione. Per il contesto generale v. [visione scientifica](docs/visione-scientifica.md).
 
-## 2. Banca dati normativa: strutture e copertura (ricontrollo 07/12/2026; seed aggiornato al 08/11/2026)
-**Stato dei file GitHub al 07/12/2026 (non certificazione normativa):**
+## 2. Banca dati normativa: strutture e copertura (ricontrollo 14/12/2026; seed aggiornato al 08/11/2026)
+**Stato dei file GitHub al 14/12/2026 (non certificazione normativa):**
 - **63 atti censiti** in [`app/seed.json`](app/seed.json).
 - **33 schede di articolo** relative a **2 atti pilota**: Legge 68/1999 e D.Lgs. 216/2003.
 - **61 atti** sono catalogati **solo a livello di atto**.
-- Il [catalogo documentale](normativa/CATALOGO-NORMATIVO-1994-2026.md) ha ricevuto integrazioni il **9, 16, 23 e 30 novembre e 7 dicembre**, ma il **seed resta a 63 atti**, con ultimo aggiornamento interno 08/11/2026. Le nuove fonti **non sono ancora state implementate** nel database.
+- Il [catalogo documentale](normativa/CATALOGO-NORMATIVO-1994-2026.md) ha ricevuto integrazioni il **9, 16, 23 e 30 novembre e 7 e 14 dicembre**, ma il **seed resta a 63 atti**, con ultimo aggiornamento interno 08/11/2026. Le nuove fonti **non sono ancora state implementate** nel database.
 - **0 testi XML integrali ufficiali distribuiti nel repository** per l'intero corpus; **0 articoli con attestazione giuridica completa**.
 - Archiviazione SQLite e importatori/analizzatori software presenti. La **presenza di codice** non prova l'esito dei test o un'importazione già eseguita.
 
@@ -129,7 +129,8 @@ Conservare URL **puntuali** degli atti, non soltanto la homepage dell'ente. Quan
 ## 7. Registro delle lacune e priorità operative
 ### Priorità alta
 - **Riconciliare catalogo e database:** valutare l'inserimento nel seed del D.Lgs. 208/2026, del DM Lavoro 134/2026 (solo se giuridicamente e tematicamente pertinente) e delle fonti documentate il 09/11; registrare date di pubblicazione, decorrenze, ambito e applicabilità. Aggiornare solo allora i conteggi e l'audit.
-- **Rivedere il monitor tecnico:** l'ultimo [rapporto disponibile al 07/12, datato 30/11](monitor/latest-report.json) registra **15 URL controllati**, **48 URL generici saltati**, **3 possibili cambiamenti di pagina da esaminare** (L. 68/1999, D.Lgs. 216/2003 e L.R. Lombardia 13/2003) e **12 pagine senza cambiamento rilevato**. Migliorare i permalink prima di attribuire copertura al monitor. Impronte/hash non dimostrano vigenza né modifiche legislative.
+- **Rivedere il monitor tecnico:** l'ultimo [rapporto disponibile al 14/12, datato 07/12](monitor/latest-report.json) registra **15 URL controllati**, **48 URL generici saltati**, **4 possibili cambiamenti di pagina da esaminare** (L. 68/1999, D.Lgs. 216/2003, DM 43/2022 e L.R. Lombardia 13/2003) e **11 pagine senza cambiamento rilevato**. Migliorare i permalink prima di attribuire copertura al monitor. Impronte/hash non dimostrano vigenza né modifiche legislative.
+- Acquisire il testo integrale e la rettifica del messaggio INPS 4115/2026; verificare decorrenza e istruzioni per la valutazione di base, nonché il regolamento ex art. 12 D.Lgs. 62/2024.
 - Valutare l'interpello 4/2026 come fonte interpretativa collegata all'art. 3 L. 68/1999; acquisire il testo e dispositivo T-141/24 prima di utilizzarlo nelle risposte. Verificare decorrenze e istruzioni SIISL e D.Lgs. 208/2026.
 - Completare **le 18 verifiche individuali ancora aperte** e rivedere le evidenze già presenti con URL e controllo della versione esatta.
 - Acquisire via canali ufficiali i testi **integrali** delle 63 fonti rilevanti, distinguendo leggi da atti amministrativi e fonti storiche.
@@ -168,6 +169,7 @@ Conservare URL **puntuali** degli atti, non soltanto la homepage dell'ente. Quan
 | 2026-11-30 | 1.5 | Riconciliazione con commit 8f2f26c: catalogo § 17, interpello 4/2026 e segnalazione T-141/24 non integralmente verificata; aggiornate priorità e limiti temporali. Seed, audit, software e test invariati rispetto al 23/11 secondo confronto Git; ultimo rapporto monitor disponibile ancora del 23/11. Nessuna nuova certificazione. |
 
 | 2026-12-07 | 1.6 | Riconciliazione con commit 8b22338 e sviluppi aziendali del 30/11 già descritti nelle sezioni 11–16; catalogo § 18, decorrenze e monitor 30/11; seed e audit invariati. Registrata anomalia del percorso predefinito del Critic dei casi; esiti CI non attestati. |
+| 2026-12-14 | 1.7 | Catalogo § 19: segnalazione INPS 4115/2026 da verificare; monitor 07/12 con quattro variazioni tecniche; seed, audit, software e test invariati. |
 
 ## 9. Come riprendere il lavoro in una nuova chat
 **Testo da incollare nella nuova chat:**
@@ -295,3 +297,13 @@ Fonte: [catalogo § 18](normativa/CATALOGO-NORMATIVO-1994-2026.md), [commit 8b22
 - Monitor: rapporto del 30/11 (15 URL controllati, 48 esclusi, 3 variazioni tecniche, 12 invariati). Il README conserva una descrizione iniziale datata 8/11, da aggiornare in una revisione separata; le sezioni successive documentano gli sviluppi.
 - Critic dei casi: il percorso DEFAULT in `ricerca_valutativa/critic_casi.py` punta alla cartella con underscore, mentre il JSON è in `ricerca-valutativa/`. L'avvio senza `--audit ricerca-valutativa/AUDIT-11-CASI-2026.json` rischia quindi di fallire; i test leggono esplicitamente il percorso corretto. Correzione e test CLI da programmare. Nessuna esecuzione dei test attestata in questa riconciliazione.
 - Registro aziendale ricontrollato: 11 casi, 0 impatti validati, 0 osservazioni aggregate, 11 contatti non inviati. Nessun contatto attivato. Nessun dato privato aggiunto. La verifica riguarda soltanto il repository.
+
+## 18. Riconciliazione del 14 dicembre 2026
+
+Confronto fra il [commit della versione 1.6](https://github.com/saracitano/normativadisabilitalavoro/commit/60c1cbd84330ebb48a71754951e3e9ea4f6d35f8) e lo stato del repository: due commit successivi, [956c10d](https://github.com/saracitano/normativadisabilitalavoro/commit/956c10d0772326e8b1f326a32528a6babbfe8285) (monitor) e [b199584](https://github.com/saracitano/normativadisabilitalavoro/commit/b199584f6cb02048c16d9de750eb1f9cdf928b07) (catalogo). Cambiati soltanto monitor/latest-report.json, monitor/state.json e catalogo normativo. Seed e audit storico: 63 identificativi coincidenti, 33 schede articolo, 45 tracce istituzionali, 18 verifiche individuali mancanti, zero articoli certificati.
+
+- [Catalogo § 19](normativa/CATALOGO-NORMATIVO-1994-2026.md): messaggio INPS 4115 del 09/12/2026, prime istruzioni per estensione nazionale della valutazione di base dal 01/01/2027 secondo indice istituzionale. [Scheda INPS](https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html). Corpo e rettifica non verificati nella ricognizione; fonte amministrativa, non nuova norma primaria; nessuna modifica automatica di quote o incentivi. Non inserita nel seed.
+- Il catalogo riporta metadati L. 68/1999 art. 2 al 11/12, decorrenza D.Lgs. 208/2026 già registrata e versione D.Lgs. 62/2024 al 08/08; regolamento ex art. 12, versione integrale attuale, dispositivo T-141/24 e applicabilità SIISL agli incentivi specifici ancora da verificare. Ricerca GU/Ministero/EUR-Lex non esaustiva; nessuna nuova legge direttamente pertinente confermata.
+- [Monitor](monitor/latest-report.json): ultimo rapporto pubblicato 07/12, 15 URL controllati, 48 esclusi, 4 variazioni tecniche (aggiunto DM 43/2022 rispetto al 30/11), 11 invariati. Nessun rapporto del 14/12 ancora presente al momento del controllo; nessuna inferenza di vigenza.
+- Software, test, registri aziendali e README non modificati nei due commit. Restano aperti il percorso DEFAULT errato del Critic dei casi e la descrizione iniziale datata del README. Nessuna esecuzione dei test effettuata in questa sessione; la ricerca dei workflow push associati al commit b199584 non ha restituito run, senza conclusioni sugli altri workflow.
+- Nessun contatto aziendale attivato né dato privato aggiunto; verifica limitata al repository, non a conversazioni o modifiche locali. Aggiornato esclusivamente MASTERFILE.
