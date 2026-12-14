@@ -316,3 +316,36 @@ Database e audit storico invariati; nessuna certificazione di vigenza articolo p
 | 2026-12-07 | Limiti | GU, EUR-Lex, riforma disabilità | Controllo non esaustivo; nessun nuovo atto direttamente pertinente confermato |
 
 Database applicativo e audit storico invariati. Nessun dato personale o riservato aggiunto.
+
+
+## 19. Ricognizione del 14 dicembre 2026
+
+**Finestra:** successiva al controllo del 7 dicembre, fino alla mattina del 14 dicembre. Ricerca mirata, non esaustiva.
+
+### Nuova fonte amministrativa da verificare integralmente
+
+- **INPS, messaggio n. 4115 del 9 dicembre 2026** — [scheda istituzionale](https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html). L'indice ufficiale identifica prime istruzioni per l'estensione nazionale della valutazione di base dal 1 gennaio 2027, in attuazione del D.Lgs. 62/2024. La pagina aperta non restituisce il corpo del documento e segnala rettifiche: testo integrale, rettifica e singole istruzioni non verificati. Natura amministrativa, non nuova norma primaria; decorrenza annunciata, non ancora operativa al 14/12. Pertinenza per accertamento ai fini lavorativi; non dedurre modifiche automatiche alle quote o agli incentivi della L. 68/1999.
+
+### Riscontri su atti già censiti
+
+- **L. 68/1999**, codice 099G0123: [Normattiva, art. 2](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=2&atto.codiceRedazionale=099G0123&atto.dataPubblicazioneGazzetta=1999-03-23), metadati di vigenza al 11/12/2026, ultimo aggiornamento pubblicato 27/06/2026. Nessuna nuova modifica riscontrata in questa scheda; non audit integrale.
+- **D.Lgs. 208/2026**, codice 26G00224: [Normattiva](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=26G00224&atto.dataPubblicazioneGazzetta=2026-11-14&tipoDettaglio=originario), confermata indicazione di entrata in vigore 02/12/2026; non riesaminato integralmente art. 6.
+- **D.Lgs. 62/2024**, codice 24G00079: [Normattiva](https://www.normattiva.it/eli/id/2024/05/14/24G00079/CONSOLIDATED/20260808), versione al 08/08/2026, ultimo aggiornamento indicato 07/08/2026. Non confermata pubblicazione del regolamento ex art. 12 né verificata integralmente la versione al 14/12.
+
+### Copertura e limiti
+
+- [GU n. 289 del 12/12/2026](https://www.gazzettaufficiale.it/eli/gu/2026/12/12/289/sg/pdf): consultato sommario, nessun titolo direttamente pertinente identificato. Altri fascicoli e supplementi non esaminati integralmente; ricerca indicizzata senza nuovi atti direttamente pertinenti confermati.
+- [Ministero del Lavoro, disabilità](https://www.lavoro.gov.it/temi-e-priorita/disabilita-e-non-autosufficienza/Pagine/default): ricerca mirata, nessuna nuova disposizione della finestra confermata.
+- EUR-Lex: ricerca indicizzata senza nuovi atti pertinenti confermati; [T-141/24](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:62024TJ0141) ancora non accessibile in consultazione diretta; dispositivo non verificato.
+- SIISL e incentivi ex art. 13 L. 68/1999: applicabilità specifica ancora non confermata.
+
+### Registro delle modifiche
+
+| Data | Tipo | Oggetto | Esito |
+|---|---|---|---|
+| 2026-12-14 | Nuova segnalazione amministrativa | INPS 4115/2026 | Identificativo e oggetto indicizzati; testo e rettifica da verificare |
+| 2026-12-14 | Riscontro puntuale | L. 68/1999 | Metadati al 11/12 |
+| 2026-12-14 | Riscontro | D.Lgs. 208/2026 e 62/2024 | Metadati riscontrati; nessuna nuova validazione integrale |
+| 2026-12-14 | Limiti | GU, Ministero, EUR-Lex | Ricerca parziale; nessun nuovo atto legislativo pertinente confermato |
+
+Database applicativo, MASTERFILE e audit storico non modificati. Nessun dato personale o riservato aggiunto.
